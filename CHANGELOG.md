@@ -6,6 +6,12 @@ while the data-licensing decision remains unresolved.
 
 ## [Unreleased]
 
+- Excluded PyYAML 6.0.4 from the development dependencies. With that version,
+  a later mapping in a `<<: [*first, *second]` sequence overrides an earlier
+  one, which fails `test_yaml_loader_preserves_merge_sequence_precedence`.
+  The tracked YAML files searched had no merge key.
+- Fixed one startup-hook test that compared a native path string with a POSIX
+  path and failed on Windows. Report serialization already used POSIX paths.
 - Replaced the primary README infographic with an English ivory, graphite and
   orange overview of the public three-detector workflow, exit-code precedence,
   manual response and coverage limits. Preserved the previous workflow image,

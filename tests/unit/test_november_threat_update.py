@@ -429,7 +429,7 @@ def test_testmetest_claude_and_vscode_hooks_are_review_findings_only(tmp_path: P
     )
 
     startup = sorted(
-        (item.rule_id, str(item.path), item.severity, item.confidence)
+        (item.rule_id, item.path.as_posix(), item.severity, item.confidence)
         for item in result.findings
         if "startup-hook" in item.rule_id
     )

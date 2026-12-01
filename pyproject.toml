@@ -24,7 +24,8 @@ dev = [
   "mypy>=1.15,<2",
   "pytest>=8.3,<9",
   "pytest-cov>=6,<7",
-  "pyyaml>=6.0,<7",
+  # 6.0.4 lets the later mapping win in a merge sequence.
+  "pyyaml>=6.0,<7,!=6.0.4",
   "ruff>=0.11,<1",
 ]
 
