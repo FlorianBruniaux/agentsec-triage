@@ -1,0 +1,27 @@
+README.md
+  s_288c3ab81425c6::t_0cde674024a361 26-28
+docs/assets/prompts/agentsec-overview.en.txt
+  s_288c3ab81425c6::t_12d655092cb95a 1-73
+docs/assets/README.md
+  s_288c3ab81425c6::t_296e4dc7475c4c 68-69,100
+  s_288c3ab81425c6::t_12d655092cb95a 1-54
+  s_288c3ab81425c6::t_0cde674024a361 55-67,70-99
+CHANGELOG.md
+  s_288c3ab81425c6::t_0cde674024a361 9-14
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "264d7ad88836dc09bcaa7c49a62170d576c3058d",
+  "prompts": {},
+  "sessions": {
+    "s_288c3ab81425c6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23163-6e84-7200-b9d4-2798052716de",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Florian BRUNIAUX <florian@bruniaux.com>"
+    }
+  }
+}
