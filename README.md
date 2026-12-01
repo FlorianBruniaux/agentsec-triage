@@ -23,7 +23,9 @@ fails closed when applicable evidence cannot be read reliably.
 Scans are **read-only** and **offline by default**. AgentSec does not certify
 that a repository, workstation, dependency set, or account is clean.
 
-![AgentSec workflow: repository source, lockfiles, and agent configuration pass through a bounded offline scan, campaign detection, coverage-aware reporting, and manual response outputs.](docs/assets/agentsec-workflow.png)
+![AgentSec overview: reviewed intelligence and one operator-selected repository feed a bounded offline scan. Reports separate findings, coverage and exit status. Manual response and coverage limits remain explicit.](docs/assets/agentsec-overview.png)
+
+[Image sources, generation prompt and review notes](docs/assets/README.md).
 
 AgentSec is a public source repository in alpha. Install it from a checked-out
 copy; no package or tagged release is authorized yet.

@@ -6,6 +6,12 @@ while the data-licensing decision remains unresolved.
 
 ## [Unreleased]
 
+- Replaced the primary README infographic with an English ivory, graphite and
+  orange overview of the public three-detector workflow, exit-code precedence,
+  manual response and coverage limits. Preserved the previous workflow image,
+  the native Gemini response, the generation prompt and a source-linked fact
+  inventory with review notes under `docs/assets/`.
+
 - FakeGit / SmartLoader / StealC agent-tool lures added on November 5, 2026
   (database 2.34.0). New detector `fakegit-archive-lure` with three rules:
   `known-fakegit-archive-hash` (`critical / confirmed`),
