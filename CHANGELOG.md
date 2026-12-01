@@ -11,7 +11,53 @@ while the data-licensing decision remains unresolved.
   manual response and coverage limits. Preserved the previous workflow image,
   the native Gemini response, the generation prompt and a source-linked fact
   inventory with review notes under `docs/assets/`.
-
+- Threat intelligence refresh for November 5 to December 1, 2026 (database
+  2.35.0, reviewed December 1). 51 confirmed advisory records from primary
+  pages: 22 for the MCP reference servers (mainly `mcp-server-git` running
+  programs named by repository configuration, fixed through 2026.11.27), 8 for
+  MCP Inspector, 9 for the MCP Registry and `mcp-publisher`, 4 MCP and agent
+  related VS Code advisories, 2 for the CodeWhale coding agent, and one each
+  for the MCP Rust and PHP SDKs, FastMCP, Zed, the GitHub Copilot plugin for
+  JetBrains and Codex Desktop for Windows (vendor page dated November 3,
+  CVE published November 5). All are `not_detected`. `CVE-2026-115563` is
+  recorded as an alias of the existing `GHSA-qx49-fqc8-xw99` record. Version
+  floors were added or raised for the reviewed fixes.
+- Two campaigns are recorded separately because no reviewed source links them
+  to each other or to FakeGit: AIR Security's TrojanPony fake skill forks (11
+  SHA-256 values and the C2 indicators, none projected to a detector) and
+  Bitdefender's repositories that steer coding agents to run `setup.js` (22
+  defanged repository links and 13 MD5 values). Both are `not_detected`. Their
+  domains stay in the campaign records, because `iocs.malicious_domains` also
+  feeds `clawhavoc-skill`.
+- `@guicai777/mcp-doctor` 1.0.1 added from OSV `MAL-2026-20295` and Knostic.
+  Coverage is `not_detected`. The version is deliberately not projected:
+  `shai-hulud-keyv` would report it under the Shai-Hulud Keyv campaign label
+  (a regression test showed that finding before the version was removed).
+  `ignored_missing_version` rises from 3 to 4. The package name is kept out of
+  the public feed.
+- Disclosure records without detector coverage: GitGuardian's measurement of
+  secrets in `.claude/settings.local.json`, and the Convex plugin skills that
+  told agents to split a download from its execution around safety checks,
+  with the removals read from the plugin repository's commits.
+- Guarded by `tests/unit/test_december_threat_update.py`. Two earlier floor
+  assertions (`mcp-registry`, `fastmcp-4`) and pinned counts were raised. The
+  license prose inventory grows to 802 fields, 774 unreviewed.
+- Scope rule for this pass: advisories from the official MCP organization and
+  for Claude Code, Codex, Copilot and VS Code, Cursor, Zed, FastMCP and
+  CodeWhale. Not added: other third-party MCP server advisories, the OpenClaw
+  advisory `GHSA-pw3x-g8v8-fvj2` (outside this pass's named scope, although
+  OpenClaw has an existing floor), VS Code advisories of the same release
+  without an MCP or agent trigger, most malware-only package advisories
+  without a research write-up, and the Codex repository CI disclosure, which
+  Bugcrowd dates September 29. Two untracked advisories dated just before the
+  window were seen and not added: MCP C# SDK `GHSA-x863-g495-4cjc` (November
+  3) and MCP Inspector `GHSA-2fw8-7jmw-r937` (November 4). A pass that starts
+  at December 1 will not pick them up. The Apiiro research page on settings
+  files was not located, so its figures are not recorded.
+- Known floor limits: date-versioned filesystem and everything server releases
+  that the advisories list as affected sort above the new semantic floors, and
+  the older `mcp-inspector` and `fastmcp-3` floors are below current fixes.
+  No `zed` floor was added, in line with the November 3 decision.
 - FakeGit / SmartLoader / StealC agent-tool lures added on November 5, 2026
   (database 2.34.0). New detector `fakegit-archive-lure` with three rules:
   `known-fakegit-archive-hash` (`critical / confirmed`),

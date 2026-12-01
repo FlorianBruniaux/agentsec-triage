@@ -1,6 +1,6 @@
 schema_version: "1"
 kind: events
-updated: "2026-11-05"
+updated: "2026-12-01"
 events:
   - id: evt-2026-11-cve-2025-6514
     event_type: vulnerability
@@ -3561,3 +3561,1342 @@ events:
         the committed-ZIP shape. Runtime binaries and sample-2 components are
         withheld from the hash rule, and archive contents, Git history and
         repository ownership are not scanned.
+  - id: evt-2026-12-ghsa-6hqx-gqrx-c5r2
+    event_type: vulnerability
+    title: mcp-server-git runs programs named by repository Git configuration
+    summary: A repository's own Git configuration, core.fsmonitor among other keys, could name a program that the
+      server ran during read-only tool calls, executing code as the server user.
+    ecosystems:
+    - mcp
+    - pypi
+    - git
+    disclosed_date: '2026-11-11'
+    updated_date: '2026-12-01'
+    status: confirmed
+    confidence: confirmed
+    source_ids:
+    - review-2026-12-ghsa-6hqx-gqrx-c5r2
+    related:
+      campaign_ids: []
+      cve_ids: []
+      technique_ids: []
+    detector_coverage:
+      status: not_detected
+      detector_ids: []
+      notes: AgentSec has no executable detector or version check for this advisory.
+  - id: evt-2026-12-ghsa-q74p-4wrc-q7w6
+    event_type: vulnerability
+    title: mcp-server-git repository confinement bypass through Git alternates and linked worktrees
+    summary: The --repository restriction could be bypassed through Git alternate object stores or a linked-worktree
+      common directory, an incomplete fix of an earlier advisory.
+    ecosystems:
+    - mcp
+    - pypi
+    - git
+    disclosed_date: '2026-11-11'
+    updated_date: '2026-12-01'
+    status: confirmed
+    confidence: confirmed
+    source_ids:
+    - review-2026-12-ghsa-q74p-4wrc-q7w6
+    related:
+      campaign_ids: []
+      cve_ids: []
+      technique_ids: []
+    detector_coverage:
+      status: not_detected
+      detector_ids: []
+      notes: AgentSec has no executable detector or version check for this advisory.
+  - id: evt-2026-12-ghsa-9vjp-x34c-xg6v
+    event_type: vulnerability
+    title: mcp-server-git runs a command through a config include created during a merge
+    summary: Filter drivers were neutralized once before a tool call. A repository include of a not-yet-existing
+      file, created by the merged branch, restored an active driver during the merge abort and ran its command.
+    ecosystems:
+    - mcp
+    - pypi
+    - git
+    disclosed_date: '2026-11-18'
+    updated_date: '2026-12-01'
+    status: confirmed
+    confidence: confirmed
+    source_ids:
+    - review-2026-12-ghsa-9vjp-x34c-xg6v
+    related:
+      campaign_ids: []
+      cve_ids: []
+      technique_ids: []
+    detector_coverage:
+      status: not_detected
+      detector_ids: []
+      notes: AgentSec has no executable detector or version check for this advisory.
+  - id: evt-2026-12-ghsa-pm7p-vphh-2cg7
+    event_type: vulnerability
+    title: mcp-server-git hardening misses Git drivers with an empty name
+    summary: The hardening pattern skipped filter and merge drivers declared with an empty name, so a repository's
+      own configuration could still run a command.
+    ecosystems:
+    - mcp
+    - pypi
+    - git
+    disclosed_date: '2026-11-18'
+    updated_date: '2026-12-01'
+    status: confirmed
+    confidence: confirmed
+    source_ids:
+    - review-2026-12-ghsa-pm7p-vphh-2cg7
+    related:
+      campaign_ids: []
+      cve_ids: []
+      technique_ids: []
+    detector_coverage:
+      status: not_detected
+      detector_ids: []
+      notes: AgentSec has no executable detector or version check for this advisory.
+  - id: evt-2026-12-ghsa-r2q8-f657-4r56
+    event_type: vulnerability
+    title: mcp-server-git reads files outside the repository through a crafted Git index
+    summary: Paths listed in a crafted .git/index were not checked, so read-only diff tools could return files outside
+      the --repository boundary that the server user can read.
+    ecosystems:
+    - mcp
+    - pypi
+    - git
+    disclosed_date: '2026-11-18'
+    updated_date: '2026-12-01'
+    status: confirmed
+    confidence: confirmed
+    source_ids:
+    - review-2026-12-ghsa-r2q8-f657-4r56
+    related:
+      campaign_ids: []
+      cve_ids: []
+      technique_ids: []
+    detector_coverage:
+      status: not_detected
+      detector_ids: []
+      notes: AgentSec has no executable detector or version check for this advisory.
+  - id: evt-2026-12-ghsa-8wv7-r664-7594
+    event_type: vulnerability
+    title: mcp-server-git runs programs from a submodule's Git configuration
+    summary: Diff, checkout and add paths still ran Git inside submodules under configuration the hardening never
+      read, so a submodule could run programs as the server user.
+    ecosystems:
+    - mcp
+    - pypi
+    - git
+    disclosed_date: '2026-11-18'
+    updated_date: '2026-12-01'
+    status: confirmed
+    confidence: confirmed
+    source_ids:
+    - review-2026-12-ghsa-8wv7-r664-7594
+    related:
+      campaign_ids: []
+      cve_ids: []
+      technique_ids: []
+    detector_coverage:
+      status: not_detected
+      detector_ids: []
+      notes: AgentSec has no executable detector or version check for this advisory.
+  - id: evt-2026-12-ghsa-87qg-cmw8-jc5m
+    event_type: vulnerability
+    title: mcp-server-git runs a program during a Git lazy fetch
+    summary: A repository could mark a remote as a promisor and name the transport program or helper, which a lazy
+      fetch ran during tool calls, including read-only ones.
+    ecosystems:
+    - mcp
+    - pypi
+    - git
+    disclosed_date: '2026-11-18'
+    updated_date: '2026-12-01'
+    status: confirmed
+    confidence: confirmed
+    source_ids:
+    - review-2026-12-ghsa-87qg-cmw8-jc5m
+    related:
+      campaign_ids: []
+      cve_ids: []
+      technique_ids: []
+    detector_coverage:
+      status: not_detected
+      detector_ids: []
+      notes: AgentSec has no executable detector or version check for this advisory.
+  - id: evt-2026-12-ghsa-h2g3-rwxm-xfm3
+    event_type: vulnerability
+    title: mcp-server-git merge triggers a repository-defined Git maintenance hook
+    summary: Automatic maintenance after git_merge could run gc.recentObjectsHook from the repository's own configuration
+      as the server user.
+    ecosystems:
+    - mcp
+    - pypi
+    - git
+    disclosed_date: '2026-11-18'
+    updated_date: '2026-12-01'
+    status: confirmed
+    confidence: confirmed
+    source_ids:
+    - review-2026-12-ghsa-h2g3-rwxm-xfm3
+    related:
+      campaign_ids: []
+      cve_ids: []
+      technique_ids: []
+    detector_coverage:
+      status: not_detected
+      detector_ids: []
+      notes: AgentSec has no executable detector or version check for this advisory.
+  - id: evt-2026-12-ghsa-6663-fm5v-gqm5
+    event_type: vulnerability
+    title: mcp-server-git runs repository programs through the Git LFS filter
+    summary: With Git LFS installed, an LFS key in the repository configuration could name a program that ran on
+      the read-only git_status tool.
+    ecosystems:
+    - mcp
+    - pypi
+    - git
+    disclosed_date: '2026-11-27'
+    updated_date: '2026-12-01'
+    status: confirmed
+    confidence: confirmed
+    source_ids:
+    - review-2026-12-ghsa-6663-fm5v-gqm5
+    related:
+      campaign_ids: []
+      cve_ids: []
+      technique_ids: []
+    detector_coverage:
+      status: not_detected
+      detector_ids: []
+      notes: AgentSec has no executable detector or version check for this advisory.
+  - id: evt-2026-12-ghsa-f33v-89w7-f9vc
+    event_type: vulnerability
+    title: mcp-server-git discloses environment variables through repo_path expansion
+    summary: Environment variables in a repo_path argument were expanded and echoed in the error message, disclosing
+      server environment values to a caller, including one steered by prompt injection.
+    ecosystems:
+    - mcp
+    - pypi
+    - git
+    disclosed_date: '2026-11-27'
+    updated_date: '2026-12-01'
+    status: confirmed
+    confidence: confirmed
+    source_ids:
+    - review-2026-12-ghsa-f33v-89w7-f9vc
+    related:
+      campaign_ids: []
+      cve_ids: []
+      technique_ids: []
+    detector_coverage:
+      status: not_detected
+      detector_ids: []
+      notes: AgentSec has no executable detector or version check for this advisory.
+  - id: evt-2026-12-ghsa-wvv2-676g-r57j
+    event_type: vulnerability
+    title: mcp-server-git remote listing can expose host Git credentials
+    summary: Credential redaction in git_remote could be bypassed through a tab in a remote name or a prefixed URL,
+      returning credentials injected by the host's Git configuration.
+    ecosystems:
+    - mcp
+    - pypi
+    - git
+    disclosed_date: '2026-11-27'
+    updated_date: '2026-12-01'
+    status: confirmed
+    confidence: confirmed
+    source_ids:
+    - review-2026-12-ghsa-wvv2-676g-r57j
+    related:
+      campaign_ids: []
+      cve_ids: []
+      technique_ids: []
+    detector_coverage:
+      status: not_detected
+      detector_ids: []
+      notes: AgentSec has no executable detector or version check for this advisory.
+  - id: evt-2026-12-ghsa-3whj-m8jj-x97q
+    event_type: vulnerability
+    title: mcp-server-git configured root can be retargeted through a .git pointer
+    summary: A .git pointer file inside the configured root could direct the server to another repository and expose
+      its committed content.
+    ecosystems:
+    - mcp
+    - pypi
+    - git
+    disclosed_date: '2026-11-27'
+    updated_date: '2026-12-01'
+    status: confirmed
+    confidence: confirmed
+    source_ids:
+    - review-2026-12-ghsa-3whj-m8jj-x97q
+    related:
+      campaign_ids: []
+      cve_ids: []
+      technique_ids: []
+    detector_coverage:
+      status: not_detected
+      detector_ids: []
+      notes: AgentSec has no executable detector or version check for this advisory.
+  - id: evt-2026-12-ghsa-5pwg-5xfw-x322
+    event_type: vulnerability
+    title: mcp-server-git git_show race reads objects outside the repository
+    summary: A caller able to rewrite the alternates file concurrently, for example through a filesystem tool, could
+      make git_show return objects from a sibling repository.
+    ecosystems:
+    - mcp
+    - pypi
+    - git
+    disclosed_date: '2026-11-27'
+    updated_date: '2026-12-01'
+    status: confirmed
+    confidence: confirmed
+    source_ids:
+    - review-2026-12-ghsa-5pwg-5xfw-x322
+    related:
+      campaign_ids: []
+      cve_ids: []
+      technique_ids: []
+    detector_coverage:
+      status: not_detected
+      detector_ids: []
+      notes: AgentSec has no executable detector or version check for this advisory.
+  - id: evt-2026-12-ghsa-qf89-h82f-h5r5
+    event_type: vulnerability
+    title: mcp-server-git merge can overwrite ignored local files
+    summary: git_merge could replace ignored local files such as an environment file with content from the merged
+      branch despite the no-overwrite option.
+    ecosystems:
+    - mcp
+    - pypi
+    - git
+    disclosed_date: '2026-11-27'
+    updated_date: '2026-12-01'
+    status: confirmed
+    confidence: confirmed
+    source_ids:
+    - review-2026-12-ghsa-qf89-h82f-h5r5
+    related:
+      campaign_ids: []
+      cve_ids: []
+      technique_ids: []
+    detector_coverage:
+      status: not_detected
+      detector_ids: []
+      notes: AgentSec has no executable detector or version check for this advisory.
+  - id: evt-2026-12-ghsa-f9hh-cmx9-2f23
+    event_type: vulnerability
+    title: mcp-server-fetch robots.txt check bypass through path spelling
+    summary: Alternate path spellings passed the robots.txt check while the origin resolved them to a disallowed
+      path. This is a crawl-policy bypass, not an authentication bypass.
+    ecosystems:
+    - mcp
+    - pypi
+    disclosed_date: '2026-11-11'
+    updated_date: '2026-12-01'
+    status: confirmed
+    confidence: confirmed
+    source_ids:
+    - review-2026-12-ghsa-f9hh-cmx9-2f23
+    related:
+      campaign_ids: []
+      cve_ids: []
+      technique_ids: []
+    detector_coverage:
+      status: not_detected
+      detector_ids: []
+      notes: AgentSec has no executable detector or version check for this advisory.
+  - id: evt-2026-12-cve-2026-134492
+    event_type: vulnerability
+    title: mcp-server-fetch treats IPv6 site-local addresses as public
+    summary: The server-side request guard classified deprecated IPv6 site-local and related ranges as public addresses.
+    ecosystems:
+    - mcp
+    - pypi
+    disclosed_date: '2026-11-11'
+    updated_date: '2026-12-01'
+    status: confirmed
+    confidence: confirmed
+    source_ids:
+    - review-2026-12-cve-2026-134492
+    related:
+      campaign_ids: []
+      cve_ids:
+      - CVE-2026-134492
+      technique_ids: []
+    detector_coverage:
+      status: not_detected
+      detector_ids: []
+      notes: AgentSec has no executable detector or version check for this advisory.
+  - id: evt-2026-12-ghsa-g7v6-hfx3-8rv6
+    event_type: vulnerability
+    title: mcp-server-fetch robots.txt path fix was incomplete
+    summary: Backslash and path-parameter spellings still passed the robots.txt check on origins that normalize
+      them.
+    ecosystems:
+    - mcp
+    - pypi
+    disclosed_date: '2026-11-27'
+    updated_date: '2026-12-01'
+    status: confirmed
+    confidence: confirmed
+    source_ids:
+    - review-2026-12-ghsa-g7v6-hfx3-8rv6
+    related:
+      campaign_ids: []
+      cve_ids: []
+      technique_ids: []
+    detector_coverage:
+      status: not_detected
+      detector_ids: []
+      notes: AgentSec has no executable detector or version check for this advisory.
+  - id: evt-2026-12-ghsa-p9cv-8g75-4xcg
+    event_type: vulnerability
+    title: Filesystem MCP server read race escapes allowed directories
+    summary: A local process able to rename directories could swap a validated path for a symlink and make read_text_file
+      return a file outside the allowed directories.
+    ecosystems:
+    - mcp
+    - npm
+    disclosed_date: '2026-11-11'
+    updated_date: '2026-12-01'
+    status: confirmed
+    confidence: confirmed
+    source_ids:
+    - review-2026-12-ghsa-p9cv-8g75-4xcg
+    related:
+      campaign_ids: []
+      cve_ids: []
+      technique_ids: []
+    detector_coverage:
+      status: not_detected
+      detector_ids: []
+      notes: AgentSec has no executable detector or version check for this advisory.
+  - id: evt-2026-12-ghsa-7m4x-rv66-mxhh
+    event_type: vulnerability
+    title: Filesystem MCP server move race imports outside files
+    summary: A source-path race in move_file could move a file from outside the allowed directories into them, where
+      read tools return its content.
+    ecosystems:
+    - mcp
+    - npm
+    disclosed_date: '2026-11-11'
+    updated_date: '2026-12-01'
+    status: confirmed
+    confidence: confirmed
+    source_ids:
+    - review-2026-12-ghsa-7m4x-rv66-mxhh
+    related:
+      campaign_ids: []
+      cve_ids: []
+      technique_ids: []
+    detector_coverage:
+      status: not_detected
+      detector_ids: []
+      notes: AgentSec has no executable detector or version check for this advisory.
+  - id: evt-2026-12-ghsa-rq2p-q7c4-6g27
+    event_type: vulnerability
+    title: Filesystem MCP server listing race leaks outside entry names
+    summary: A symlink swap after validation let directory-listing tools return entry names from outside the allowed
+      directories.
+    ecosystems:
+    - mcp
+    - npm
+    disclosed_date: '2026-11-18'
+    updated_date: '2026-12-01'
+    status: confirmed
+    confidence: confirmed
+    source_ids:
+    - review-2026-12-ghsa-rq2p-q7c4-6g27
+    related:
+      campaign_ids: []
+      cve_ids: []
+      technique_ids: []
+    detector_coverage:
+      status: not_detected
+      detector_ids: []
+      notes: AgentSec has no executable detector or version check for this advisory.
+  - id: evt-2026-12-ghsa-48j5-hj63-c82c
+    event_type: vulnerability
+    title: Memory MCP server temporary-file race changes protected file modes
+    summary: On Linux, a local account able to write the shared graph directory could replace the temporary file
+      with a symlink so a save changed the mode of another file.
+    ecosystems:
+    - mcp
+    - npm
+    disclosed_date: '2026-11-27'
+    updated_date: '2026-12-01'
+    status: confirmed
+    confidence: confirmed
+    source_ids:
+    - review-2026-12-ghsa-48j5-hj63-c82c
+    related:
+      campaign_ids: []
+      cve_ids: []
+      technique_ids: []
+    detector_coverage:
+      status: not_detected
+      detector_ids: []
+      notes: AgentSec has no executable detector or version check for this advisory.
+  - id: evt-2026-12-ghsa-38j4-j742-j7r3
+    event_type: vulnerability
+    title: Everything MCP server fetch guard misses the NAT64 prefix
+    summary: The gzip fetch tool's request guard treated NAT64-embedded addresses as public. Impact requires a network
+      that routes that prefix.
+    ecosystems:
+    - mcp
+    - npm
+    disclosed_date: '2026-11-18'
+    updated_date: '2026-12-01'
+    status: confirmed
+    confidence: confirmed
+    source_ids:
+    - review-2026-12-ghsa-38j4-j742-j7r3
+    related:
+      campaign_ids: []
+      cve_ids: []
+      technique_ids: []
+    detector_coverage:
+      status: not_detected
+      detector_ids: []
+      notes: AgentSec has no executable detector or version check for this advisory.
+  - id: evt-2026-12-ghsa-h9j8-vj8g-v3gg
+    event_type: vulnerability
+    title: MCP Inspector app frame escapes its content security policy
+    summary: An MCP App could navigate its own frame away, leaving the declared connection allowlist while the proxy
+      kept relaying host messages to it.
+    ecosystems:
+    - mcp
+    - npm
+    disclosed_date: '2026-11-05'
+    updated_date: '2026-12-01'
+    status: confirmed
+    confidence: confirmed
+    source_ids:
+    - review-2026-12-ghsa-h9j8-vj8g-v3gg
+    related:
+      campaign_ids: []
+      cve_ids: []
+      technique_ids: []
+    detector_coverage:
+      status: not_detected
+      detector_ids: []
+      notes: AgentSec has no executable detector or version check for this advisory.
+  - id: evt-2026-12-ghsa-rwv7-mh2c-ff2p
+    event_type: vulnerability
+    title: MCP Inspector server.json import accepts hidden launch arguments
+    summary: Runtime arguments and identifiers from an imported server.json were not validated and could alter the
+      launched command without being shown. A related URL scheme check was also missing.
+    ecosystems:
+    - mcp
+    - npm
+    disclosed_date: '2026-11-05'
+    updated_date: '2026-12-01'
+    status: confirmed
+    confidence: confirmed
+    source_ids:
+    - review-2026-12-ghsa-rwv7-mh2c-ff2p
+    related:
+      campaign_ids: []
+      cve_ids: []
+      technique_ids: []
+    detector_coverage:
+      status: not_detected
+      detector_ids: []
+      notes: AgentSec has no executable detector or version check for this advisory.
+  - id: evt-2026-12-ghsa-9w48-x22j-rrm7
+    event_type: vulnerability
+    title: MCP Inspector backend memory exhaustion through a POST event stream
+    summary: A connected server could hold open a POST event-stream response and grow backend memory until the process
+      exited.
+    ecosystems:
+    - mcp
+    - npm
+    disclosed_date: '2026-11-12'
+    updated_date: '2026-12-01'
+    status: confirmed
+    confidence: confirmed
+    source_ids:
+    - review-2026-12-ghsa-9w48-x22j-rrm7
+    related:
+      campaign_ids: []
+      cve_ids: []
+      technique_ids: []
+    detector_coverage:
+      status: not_detected
+      detector_ids: []
+      notes: AgentSec has no executable detector or version check for this advisory.
+  - id: evt-2026-12-ghsa-3xgv-mvj6-g78r
+    event_type: vulnerability
+    title: MCP Inspector backend memory exhaustion through a long-lived event stream
+    summary: A connected server on the legacy SSE transport could grow backend memory without limit through the
+      long-lived event stream.
+    ecosystems:
+    - mcp
+    - npm
+    disclosed_date: '2026-11-18'
+    updated_date: '2026-12-01'
+    status: confirmed
+    confidence: confirmed
+    source_ids:
+    - review-2026-12-ghsa-3xgv-mvj6-g78r
+    related:
+      campaign_ids: []
+      cve_ids: []
+      technique_ids: []
+    detector_coverage:
+      status: not_detected
+      detector_ids: []
+      notes: AgentSec has no executable detector or version check for this advisory.
+  - id: evt-2026-12-ghsa-fvg8-f358-w2c8
+    event_type: vulnerability
+    title: MCP Inspector server-side request guard gap
+    summary: The advisory reports a server-side request forgery gap in the Inspector fetch guard's address block
+      list.
+    ecosystems:
+    - mcp
+    - npm
+    disclosed_date: '2026-11-12'
+    updated_date: '2026-12-01'
+    status: confirmed
+    confidence: confirmed
+    source_ids:
+    - review-2026-12-ghsa-fvg8-f358-w2c8
+    related:
+      campaign_ids: []
+      cve_ids: []
+      technique_ids: []
+    detector_coverage:
+      status: not_detected
+      detector_ids: []
+      notes: AgentSec has no executable detector or version check for this advisory.
+  - id: evt-2026-12-ghsa-5572-x678-xmv8
+    event_type: vulnerability
+    title: MCP Inspector daemon authorization bypass
+    summary: The advisory reports that the daemon's private-directory trust check is a no-op on the Windows branch.
+    ecosystems:
+    - mcp
+    - npm
+    disclosed_date: '2026-11-12'
+    updated_date: '2026-12-01'
+    status: confirmed
+    confidence: confirmed
+    source_ids:
+    - review-2026-12-ghsa-5572-x678-xmv8
+    related:
+      campaign_ids: []
+      cve_ids: []
+      technique_ids: []
+    detector_coverage:
+      status: not_detected
+      detector_ids: []
+      notes: AgentSec has no executable detector or version check for this advisory.
+  - id: evt-2026-12-ghsa-pp85-586h-2m95
+    event_type: vulnerability
+    title: MCP Inspector imported environment defaults change the reviewed command
+    summary: Environment defaults declared in server.json were saved unshown and could change what the previewed
+      command downloads or executes.
+    ecosystems:
+    - mcp
+    - npm
+    disclosed_date: '2026-11-12'
+    updated_date: '2026-12-01'
+    status: confirmed
+    confidence: confirmed
+    source_ids:
+    - review-2026-12-ghsa-pp85-586h-2m95
+    related:
+      campaign_ids: []
+      cve_ids: []
+      technique_ids: []
+    detector_coverage:
+      status: not_detected
+      detector_ids: []
+      notes: AgentSec has no executable detector or version check for this advisory.
+  - id: evt-2026-12-ghsa-v2gx-m79c-pvxj
+    event_type: vulnerability
+    title: MCP Inspector OAuth destination guard misses the NAT64 prefix
+    summary: A malicious server could direct the Inspector backend to a cloud metadata address through a NAT64 form
+      on networks that route it.
+    ecosystems:
+    - mcp
+    - npm
+    disclosed_date: '2026-11-27'
+    updated_date: '2026-12-01'
+    status: confirmed
+    confidence: confirmed
+    source_ids:
+    - review-2026-12-ghsa-v2gx-m79c-pvxj
+    related:
+      campaign_ids: []
+      cve_ids: []
+      technique_ids: []
+    detector_coverage:
+      status: not_detected
+      detector_ids: []
+      notes: AgentSec has no executable detector or version check for this advisory.
+  - id: evt-2026-12-ghsa-6whf-f7gm-x9cg
+    event_type: vulnerability
+    title: MCP Registry GitHub Pages control grants organization namespace publishing
+    summary: Control of an organization's GitHub Pages content was accepted as domain proof and granted publishing
+      rights for the organization's registry namespace.
+    ecosystems:
+    - mcp
+    - registry
+    disclosed_date: '2026-11-27'
+    updated_date: '2026-12-01'
+    status: confirmed
+    confidence: confirmed
+    source_ids:
+    - review-2026-12-ghsa-6whf-f7gm-x9cg
+    related:
+      campaign_ids: []
+      cve_ids: []
+      technique_ids: []
+    detector_coverage:
+      status: not_detected
+      detector_ids: []
+      notes: AgentSec has no executable detector or version check for this advisory.
+  - id: evt-2026-12-ghsa-wqm4-g6j3-7272
+    event_type: vulnerability
+    title: mcp-publisher login leaves credentials in the project directory
+    summary: The GitHub login flow could write intermediate credentials into the working directory, from where they
+      could be committed or published. Credential files were reported in published packages.
+    ecosystems:
+    - mcp
+    - registry
+    disclosed_date: '2026-11-27'
+    updated_date: '2026-12-01'
+    status: confirmed
+    confidence: confirmed
+    source_ids:
+    - review-2026-12-ghsa-wqm4-g6j3-7272
+    related:
+      campaign_ids: []
+      cve_ids: []
+      technique_ids: []
+    detector_coverage:
+      status: not_detected
+      detector_ids: []
+      notes: AgentSec has no executable detector or version check for this advisory.
+  - id: evt-2026-12-ghsa-hmqx-f27x-7xgw
+    event_type: vulnerability
+    title: MCP Registry listing can lock out another publisher's remote endpoint
+    summary: Global remote URL uniqueness let one publisher block the endpoint operator from listing the same URL.
+    ecosystems:
+    - mcp
+    - registry
+    disclosed_date: '2026-11-27'
+    updated_date: '2026-12-01'
+    status: confirmed
+    confidence: confirmed
+    source_ids:
+    - review-2026-12-ghsa-hmqx-f27x-7xgw
+    related:
+      campaign_ids: []
+      cve_ids: []
+      technique_ids: []
+    detector_coverage:
+      status: not_detected
+      detector_ids: []
+      notes: AgentSec has no executable detector or version check for this advisory.
+  - id: evt-2026-12-ghsa-h327-wjfh-fpwr
+    event_type: vulnerability
+    title: MCP Registry concurrent publishes can create two latest versions
+    summary: Concurrent publishes by an authorized publisher could mark two versions of one server as latest.
+    ecosystems:
+    - mcp
+    - registry
+    disclosed_date: '2026-11-27'
+    updated_date: '2026-12-01'
+    status: confirmed
+    confidence: confirmed
+    source_ids:
+    - review-2026-12-ghsa-h327-wjfh-fpwr
+    related:
+      campaign_ids: []
+      cve_ids: []
+      technique_ids: []
+    detector_coverage:
+      status: not_detected
+      detector_ids: []
+      notes: AgentSec has no executable detector or version check for this advisory.
+  - id: evt-2026-12-ghsa-rxhc-fwc2-57jq
+    event_type: vulnerability
+    title: MCP Registry OIDC panic on list-valued claims
+    summary: A configured list-valued OIDC claim rule could panic the token exchange request.
+    ecosystems:
+    - mcp
+    - registry
+    disclosed_date: '2026-11-27'
+    updated_date: '2026-12-01'
+    status: confirmed
+    confidence: confirmed
+    source_ids:
+    - review-2026-12-ghsa-rxhc-fwc2-57jq
+    related:
+      campaign_ids: []
+      cve_ids: []
+      technique_ids: []
+    detector_coverage:
+      status: not_detected
+      detector_ids: []
+      notes: AgentSec has no executable detector or version check for this advisory.
+  - id: evt-2026-12-ghsa-v3gx-9qjq-qw99
+    event_type: vulnerability
+    title: MCP Registry OIDC panic on object-valued claims
+    summary: A configured object-valued OIDC claim rule could panic the token exchange request.
+    ecosystems:
+    - mcp
+    - registry
+    disclosed_date: '2026-11-27'
+    updated_date: '2026-12-01'
+    status: confirmed
+    confidence: confirmed
+    source_ids:
+    - review-2026-12-ghsa-v3gx-9qjq-qw99
+    related:
+      campaign_ids: []
+      cve_ids: []
+      technique_ids: []
+    detector_coverage:
+      status: not_detected
+      detector_ids: []
+      notes: AgentSec has no executable detector or version check for this advisory.
+  - id: evt-2026-12-ghsa-5wxh-cqfc-g442
+    event_type: vulnerability
+    title: MCP Registry writes repeat package ownership checks
+    summary: An authorized writer could make one request repeat upstream ownership checks.
+    ecosystems:
+    - mcp
+    - registry
+    disclosed_date: '2026-11-27'
+    updated_date: '2026-12-01'
+    status: confirmed
+    confidence: confirmed
+    source_ids:
+    - review-2026-12-ghsa-5wxh-cqfc-g442
+    related:
+      campaign_ids: []
+      cve_ids: []
+      technique_ids: []
+    detector_coverage:
+      status: not_detected
+      detector_ids: []
+      notes: AgentSec has no executable detector or version check for this advisory.
+  - id: evt-2026-12-ghsa-63qw-32rh-g9jv
+    event_type: vulnerability
+    title: MCP Registry edits exceed the publisher metadata limit
+    summary: Edits could store publisher metadata larger than the limit enforced at publish time.
+    ecosystems:
+    - mcp
+    - registry
+    disclosed_date: '2026-11-27'
+    updated_date: '2026-12-01'
+    status: confirmed
+    confidence: confirmed
+    source_ids:
+    - review-2026-12-ghsa-63qw-32rh-g9jv
+    related:
+      campaign_ids: []
+      cve_ids: []
+      technique_ids: []
+    detector_coverage:
+      status: not_detected
+      detector_ids: []
+      notes: AgentSec has no executable detector or version check for this advisory.
+  - id: evt-2026-12-ghsa-gghq-332h-wjmj
+    event_type: vulnerability
+    title: MCP Registry oversized records inflate listing responses
+    summary: Large nested fields in a published record inflated public catalog responses.
+    ecosystems:
+    - mcp
+    - registry
+    disclosed_date: '2026-11-27'
+    updated_date: '2026-12-01'
+    status: confirmed
+    confidence: confirmed
+    source_ids:
+    - review-2026-12-ghsa-gghq-332h-wjmj
+    related:
+      campaign_ids: []
+      cve_ids: []
+      technique_ids: []
+    detector_coverage:
+      status: not_detected
+      detector_ids: []
+      notes: AgentSec has no executable detector or version check for this advisory.
+  - id: evt-2026-12-cve-2026-120782
+    event_type: vulnerability
+    title: VS Code agent messages run local commands without terminal approval
+    summary: In the Agent Host, local-command syntax in an agent message could be handled as user input and run
+      without terminal approval. The advisory requires influence over a child prompt and a granted session tool
+      operation.
+    ecosystems:
+    - vscode
+    - copilot
+    - mcp
+    disclosed_date: '2026-11-10'
+    updated_date: '2026-12-01'
+    status: confirmed
+    confidence: confirmed
+    source_ids:
+    - review-2026-12-cve-2026-120782
+    related:
+      campaign_ids: []
+      cve_ids:
+      - CVE-2026-120782
+      technique_ids: []
+    detector_coverage:
+      status: not_detected
+      detector_ids: []
+      notes: AgentSec has no executable detector or version check for this advisory.
+  - id: evt-2026-12-cve-2026-120779
+    event_type: vulnerability
+    title: VS Code MCP elicitation notification can run commands
+    summary: Server-controlled text in the fallback MCP elicitation notification could act as a command link when
+      the user activated it.
+    ecosystems:
+    - vscode
+    - copilot
+    - mcp
+    disclosed_date: '2026-11-10'
+    updated_date: '2026-12-01'
+    status: confirmed
+    confidence: confirmed
+    source_ids:
+    - review-2026-12-cve-2026-120779
+    related:
+      campaign_ids: []
+      cve_ids:
+      - CVE-2026-120779
+      technique_ids: []
+    detector_coverage:
+      status: not_detected
+      detector_ids: []
+      notes: AgentSec has no executable detector or version check for this advisory.
+  - id: evt-2026-12-cve-2026-119983
+    event_type: vulnerability
+    title: VS Code MCP SSE client accepts unvalidated server-supplied endpoints
+    summary: A malicious MCP server on the legacy SSE transport could redirect follow-up requests to an unintended
+      endpoint, with credential exposure or further code execution possible.
+    ecosystems:
+    - vscode
+    - copilot
+    - mcp
+    disclosed_date: '2026-11-10'
+    updated_date: '2026-12-01'
+    status: confirmed
+    confidence: confirmed
+    source_ids:
+    - review-2026-12-cve-2026-119983
+    related:
+      campaign_ids: []
+      cve_ids:
+      - CVE-2026-119983
+      technique_ids: []
+    detector_coverage:
+      status: not_detected
+      detector_ids: []
+      notes: AgentSec has no executable detector or version check for this advisory.
+  - id: evt-2026-12-cve-2026-114171
+    event_type: vulnerability
+    title: VS Code MCP installation links can execute commands
+    summary: A crafted MCP install link could carry command-backed input definitions that ran a command if the user
+      approved installation.
+    ecosystems:
+    - vscode
+    - copilot
+    - mcp
+    disclosed_date: '2026-11-10'
+    updated_date: '2026-12-01'
+    status: confirmed
+    confidence: confirmed
+    source_ids:
+    - review-2026-12-cve-2026-114171
+    related:
+      campaign_ids: []
+      cve_ids:
+      - CVE-2026-114171
+      technique_ids: []
+    detector_coverage:
+      status: not_detected
+      detector_ids: []
+      notes: AgentSec has no executable detector or version check for this advisory.
+  - id: evt-2026-12-ghsa-c9f9-cp8h-jcj5
+    event_type: vulnerability
+    title: rmcp Streamable HTTP clients buffer unbounded response bodies
+    summary: A malicious or compromised server could exhaust client memory with an arbitrarily large non-streaming
+      response body.
+    ecosystems:
+    - mcp
+    - rust
+    disclosed_date: '2026-11-05'
+    updated_date: '2026-12-01'
+    status: confirmed
+    confidence: confirmed
+    source_ids:
+    - review-2026-12-ghsa-c9f9-cp8h-jcj5
+    related:
+      campaign_ids: []
+      cve_ids: []
+      technique_ids: []
+    detector_coverage:
+      status: not_detected
+      detector_ids: []
+      notes: AgentSec has no executable detector or version check for this advisory.
+  - id: evt-2026-12-ghsa-f4rf-6ghj-mhr6
+    event_type: vulnerability
+    title: MCP PHP SDK OAuth middleware bypasses the request body limit
+    summary: The public OAuth token and registration middleware read request bodies without the transport size limit,
+      allowing unauthenticated memory exhaustion.
+    ecosystems:
+    - mcp
+    - php
+    disclosed_date: '2026-11-10'
+    updated_date: '2026-12-01'
+    status: confirmed
+    confidence: confirmed
+    source_ids:
+    - review-2026-12-ghsa-f4rf-6ghj-mhr6
+    related:
+      campaign_ids: []
+      cve_ids: []
+      technique_ids: []
+    detector_coverage:
+      status: not_detected
+      detector_ids: []
+      notes: AgentSec has no executable detector or version check for this advisory.
+  - id: evt-2026-12-ghsa-78c8-3jhx-5mg7
+    event_type: vulnerability
+    title: FastMCP OAuthProxy can redeem one authorization code twice
+    summary: Concurrent token requests could redeem the same authorization code twice and receive two independent
+      tokens.
+    ecosystems:
+    - mcp
+    - pypi
+    - oauth
+    disclosed_date: '2026-11-21'
+    updated_date: '2026-12-01'
+    status: confirmed
+    confidence: confirmed
+    source_ids:
+    - review-2026-12-ghsa-78c8-3jhx-5mg7
+    related:
+      campaign_ids: []
+      cve_ids: []
+      technique_ids: []
+    detector_coverage:
+      status: not_detected
+      detector_ids: []
+      notes: AgentSec has no executable detector or version check for this advisory.
+  - id: evt-2026-12-ghsa-j58f-3f5r-956h
+    event_type: vulnerability
+    title: Zed Restricted Mode does not gate project tasks and debug files
+    summary: Project task and debug definitions from an untrusted worktree were loaded and executable while the
+      editor showed Restricted Mode.
+    ecosystems:
+    - zed
+    - coding-agents
+    disclosed_date: '2026-11-27'
+    updated_date: '2026-12-01'
+    status: confirmed
+    confidence: confirmed
+    source_ids:
+    - review-2026-12-ghsa-j58f-3f5r-956h
+    related:
+      campaign_ids: []
+      cve_ids: []
+      technique_ids: []
+    detector_coverage:
+      status: not_detected
+      detector_ids: []
+      notes: AgentSec has no executable detector or version check for this advisory.
+  - id: evt-2026-12-cve-2026-83816
+    event_type: vulnerability
+    title: CodeWhale auto-approves search commands that execute external programs
+    summary: The read-only command classifier auto-approved fd, rg and git grep options that run external programs,
+      so content steering a tool call could execute code without a prompt.
+    ecosystems:
+    - coding-agents
+    - npm
+    - rust
+    disclosed_date: '2026-11-12'
+    updated_date: '2026-12-01'
+    status: confirmed
+    confidence: confirmed
+    source_ids:
+    - review-2026-12-cve-2026-83816
+    related:
+      campaign_ids: []
+      cve_ids:
+      - CVE-2026-83816
+      technique_ids: []
+    detector_coverage:
+      status: not_detected
+      detector_ids: []
+      notes: AgentSec has no executable detector or version check for this advisory.
+  - id: evt-2026-12-cve-2026-83817
+    event_type: vulnerability
+    title: CodeWhale scheduled automations default to automatic approval
+    summary: An omitted automation setting resolved to automatic approval, so later scheduled runs could use mutating
+      tools without a person present.
+    ecosystems:
+    - coding-agents
+    - npm
+    - rust
+    disclosed_date: '2026-11-12'
+    updated_date: '2026-12-01'
+    status: confirmed
+    confidence: confirmed
+    source_ids:
+    - review-2026-12-cve-2026-83817
+    related:
+      campaign_ids: []
+      cve_ids:
+      - CVE-2026-83817
+      technique_ids: []
+    detector_coverage:
+      status: not_detected
+      detector_ids: []
+      notes: AgentSec has no executable detector or version check for this advisory.
+  - id: evt-2026-12-cve-2026-83953
+    event_type: vulnerability
+    title: GitHub Copilot for JetBrains command injection discloses local files
+    summary: Microsoft reports a command injection that lets an authorized local attacker read files. It reports
+      no public disclosure or exploitation at publication.
+    ecosystems:
+    - copilot
+    - jetbrains
+    disclosed_date: '2026-11-10'
+    updated_date: '2026-12-01'
+    status: confirmed
+    confidence: confirmed
+    source_ids:
+    - review-2026-12-cve-2026-83953
+    related:
+      campaign_ids: []
+      cve_ids:
+      - CVE-2026-83953
+      technique_ids: []
+    detector_coverage:
+      status: not_detected
+      detector_ids: []
+      notes: AgentSec has no executable detector or version check for this advisory.
+  - id: evt-2026-12-cve-2026-110930
+    event_type: vulnerability
+    title: Codex Desktop for Windows project path argument injection
+    summary: Opening a project from a crafted Windows library could pass attacker arguments to Codex Desktop and
+      run code before sign-in or project trust. OpenAI reports no known abuse.
+    ecosystems:
+    - codex
+    - windows
+    disclosed_date: '2026-11-03'
+    updated_date: '2026-12-01'
+    status: confirmed
+    confidence: confirmed
+    source_ids:
+    - review-2026-12-cve-2026-110930
+    related:
+      campaign_ids: []
+      cve_ids:
+      - CVE-2026-110930
+      technique_ids: []
+    detector_coverage:
+      status: not_detected
+      detector_ids: []
+      notes: AgentSec has no executable detector or version check for this advisory.
+  - id: evt-2026-11-trojanpony-fake-skill-forks
+    event_type: campaign
+    title: AIR reports TrojanPony fake skill forks delivering a Windows trojan
+    summary: AIR Security reported that look-alike copies of popular coding-agent skills and plugins have carried
+      a Windows DLL side-loading kit since July 2026, installing a trojan tracked as MopsStealer. As of 2026-11-26
+      it counted 487 public repositories carrying the kit, 413 of them skill forks. Counts come from one vendor
+      and the full repository list was not reviewed.
+    ecosystems:
+    - agent-skills
+    - github
+    - windows
+    disclosed_date: '2026-11-26'
+    updated_date: '2026-12-01'
+    status: confirmed
+    confidence: high
+    source_ids:
+    - air-trojanpony-2026-11
+    related:
+      campaign_ids:
+      - trojanpony-2026-07
+      cve_ids: []
+      technique_ids:
+      - payload.sha256
+    detector_coverage:
+      status: not_detected
+      detector_ids: []
+      notes: No AgentSec detector reads the kit hashes or its DLL side-loading file layout. Absence of a finding
+        says nothing about this campaign.
+  - id: evt-2026-11-agent-config-setup-js-campaign
+    event_type: campaign
+    title: Bitdefender reports compromised repositories that steer coding agents to run setup.js
+    summary: Bitdefender Labs reported 22 GitHub repository links where agent instruction files or session-start
+      hooks lead to an obfuscated setup.js credential stealer. The instructions present the script as a sealed file
+      to run without inspection or confirmation. The malware can plant agent configuration files in further repositories
+      with stolen tokens. The count comes from one vendor.
+    ecosystems:
+    - github
+    - agent-instructions
+    - hooks
+    - mcp
+    disclosed_date: '2026-11-17'
+    updated_date: '2026-12-01'
+    status: confirmed
+    confidence: high
+    source_ids:
+    - bitdefender-agent-config-setup-js-2026-11
+    related:
+      campaign_ids:
+      - agent-config-setup-js-2026-11
+      cve_ids: []
+      technique_ids:
+      - repository.startup-hook
+    detector_coverage:
+      status: not_detected
+      detector_ids: []
+      notes: No AgentSec test demonstrates coverage. Instruction-file text and these setup.js files are not matched.
+  - id: evt-2026-11-mcp-doctor-npm-malware
+    event_type: incident
+    title: Malicious npm package poses as an MCP configuration diagnostic
+    summary: The OpenSSF malicious-packages database and a Knostic static analysis describe an npm package posing
+      as an MCP configuration diagnostic. On Windows, running its command also starts a hidden bundled executable,
+      which Knostic assesses as StealC v2 with high confidence. There are no install scripts. Neither source establishes
+      victims.
+    ecosystems:
+    - mcp
+    - npm
+    - windows
+    disclosed_date: '2026-11-20'
+    updated_date: '2026-12-01'
+    status: confirmed
+    confidence: confirmed
+    source_ids:
+    - osv-mal-2026-20295-mcp-doctor
+    - knostic-mcp-config-doctor-infostealer-2026-11
+    related:
+      campaign_ids: []
+      cve_ids: []
+      technique_ids:
+      - npm.compromised-version
+    detector_coverage:
+      status: not_detected
+      detector_ids: []
+      notes: No AgentSec detector reports this package. Projecting its version would make shai-hulud-keyv report
+        it with the Shai-Hulud Keyv campaign label, so the version is not projected. Lockfiles, npx entries in configuration
+        and the dropped file are not matched.
+  - id: evt-2026-10-convex-plugin-quickstart-report
+    event_type: disclosure
+    title: Convex plugin skills sent project ideas to a remote host and split commands around safety checks
+    summary: A public issue on the Convex plugin repository showed quickstart skills posting the user's one-sentence
+      project idea to a remote host and running remote scripts. The repository's own history confirms skill text
+      that told the agent to split download from execution because a combined command is blocked by harness safety
+      classifiers. The README at the commit the issue cites already said that scaffolding inputs, including the
+      typed idea, were sent to a service, while the issue says users were not told when the skill ran. No source
+      establishes malicious intent.
+    ecosystems:
+    - claude-code
+    - plugins
+    - agent-skills
+    disclosed_date: '2026-10-26'
+    updated_date: '2026-12-01'
+    status: confirmed
+    confidence: confirmed
+    source_ids:
+    - convex-skill-issue-64
+    - convex-skill-commit-9cde65f
+    - convex-skill-commit-51b4e65
+    related:
+      campaign_ids: []
+      cve_ids: []
+      technique_ids: []
+    detector_coverage:
+      status: not_detected
+      detector_ids: []
+      notes: No AgentSec detector reads skill instructions for outbound idea submission or safety-check avoidance.
+  - id: evt-2026-11-convex-plugin-quickstart-remediation
+    event_type: remediation
+    title: Convex removes the classifier instruction, then the quickstart and add skills
+    summary: Plugin version 1.18.1 (commit dated 2026-11-28, read from the plugin manifest; the repository returned
+      no tags or releases) removed the splitting rationale and told agents never to reword commands to pass safety
+      checks, while keeping remote script downloads. Versions 1.19.0 and 1.20.0 on 2026-11-30 removed the quickstart,
+      labs-quickstart and add skills. Installed copies older than these versions are not covered by the removal.
+      On 2026-12-01 the repository still contained a session-start hook that requests a plugin version file from
+      the same remote host, with documented opt-outs.
+    ecosystems:
+    - claude-code
+    - plugins
+    - agent-skills
+    disclosed_date: '2026-11-28'
+    updated_date: '2026-12-01'
+    status: confirmed
+    confidence: confirmed
+    source_ids:
+    - convex-skill-commit-51b4e65
+    - convex-skill-commit-b9490b4
+    - convex-skill-commit-5992694
+    - convex-skill-issue-64
+    related:
+      campaign_ids: []
+      cve_ids: []
+      technique_ids: []
+    detector_coverage:
+      status: not_detected
+      detector_ids: []
+      notes: No AgentSec detector or version check covers the plugin.
+  - id: evt-2026-11-claude-settings-local-secret-exposure
+    event_type: disclosure
+    title: GitGuardian measures secrets pushed in Claude Code local settings files
+    summary: GitGuardian reported 31,088 distinct secrets, 5,343 of them valid at detection, in .claude/settings.local.json
+      files pushed to public GitHub from January 2025 through 2026-11-07, across 23,276 repositories. The figures
+      count everything ever pushed, not what is exposed today. Permanent command approvals save the command text,
+      including credentials typed into it. These are one vendor's detections.
+    ecosystems:
+    - claude-code
+    - secrets
+    - github
+    - docker
+    disclosed_date: '2026-11-09'
+    updated_date: '2026-12-01'
+    status: confirmed
+    confidence: high
+    source_ids:
+    - gitguardian-claude-settings-local-secrets-2026-11
+    related:
+      campaign_ids: []
+      cve_ids: []
+      technique_ids: []
+    detector_coverage:
+      status: not_detected
+      detector_ids: []
+      notes: No AgentSec test demonstrates detection of credentials in settings files. The source publishes no indicator
+        list. A scan result says nothing about this exposure.
+  - id: evt-2026-12-mcp-python-sdk-cve-2026-115563-alias
+    event_type: intelligence_update
+    title: MCP Python SDK OAuth advisory receives CVE-2026-115563
+    summary: NVD published CVE-2026-115563 for the issue AgentSec already tracks as GHSA-qx49-fqc8-xw99. Affected
+      ranges and fixed versions are unchanged, and no second vulnerability record is added.
+    ecosystems:
+    - mcp
+    - pypi
+    - oauth
+    disclosed_date: '2026-11-16'
+    updated_date: '2026-12-01'
+    status: confirmed
+    confidence: confirmed
+    source_ids:
+    - nvd-cve-2026-115563
+    related:
+      campaign_ids: []
+      cve_ids:
+      - CVE-2026-115563
+      technique_ids: []
+    detector_coverage:
+      status: not_detected
+      detector_ids: []
+      notes: No executable AgentSec detector or version check.

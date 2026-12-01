@@ -1514,6 +1514,26 @@
     },
     {
       "classification": "UNKNOWN",
+      "field_path": "cve_database[id=CVE-2026-110930].description",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://openai.com/security/advisories/cve-2026-110930/"
+      ],
+      "value_sha256": "6750048d297e5ab9d1854be5212f0231bf3e5cb97ce1260a8964941b83d09fa0"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=CVE-2026-110930].notes",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://openai.com/security/advisories/cve-2026-110930/"
+      ],
+      "value_sha256": "3c30a9a7f5b6e4e5bc996f69c6b88757833704419a9c532696c23779a897faf6"
+    },
+    {
+      "classification": "UNKNOWN",
       "field_path": "cve_database[id=CVE-2026-111091].description",
       "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
       "review_state": "UNREVIEWED",
@@ -1614,6 +1634,26 @@
     },
     {
       "classification": "UNKNOWN",
+      "field_path": "cve_database[id=CVE-2026-114171].description",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/microsoft/vscode/security/advisories/GHSA-crhv-2887-p3xr"
+      ],
+      "value_sha256": "873e5c1181ad5d783961ee73b345dfb92761b7b7fecd903e2ac9ffccf2cd7262"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=CVE-2026-114171].notes",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/microsoft/vscode/security/advisories/GHSA-crhv-2887-p3xr"
+      ],
+      "value_sha256": "04ce8cd5ebad910a901cdefd66d7d601b96a0196950fcb69713a32cb267a3844"
+    },
+    {
+      "classification": "UNKNOWN",
       "field_path": "cve_database[id=CVE-2026-115477].description",
       "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
       "review_state": "UNREVIEWED",
@@ -1654,6 +1694,66 @@
     },
     {
       "classification": "UNKNOWN",
+      "field_path": "cve_database[id=CVE-2026-119983].description",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/microsoft/vscode/security/advisories/GHSA-4x35-6qr8-ww48"
+      ],
+      "value_sha256": "1d1d99b2dafb0d736a832878e66cfc3aecb4419831ae98598a6bc03cc96a3854"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=CVE-2026-119983].notes",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/microsoft/vscode/security/advisories/GHSA-4x35-6qr8-ww48"
+      ],
+      "value_sha256": "2654e30bc1751e8dd0c6bee3ef0e2ce8fba8a8dd780d4b70352fd14f98edb29b"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=CVE-2026-120779].description",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/microsoft/vscode/security/advisories/GHSA-66hq-jw93-462h"
+      ],
+      "value_sha256": "603e6effee8e2057302840a8f2727b6e2ceb5474999037cfea4f2193f8692806"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=CVE-2026-120779].notes",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/microsoft/vscode/security/advisories/GHSA-66hq-jw93-462h"
+      ],
+      "value_sha256": "600cc2bc02b972510f9e4ca1c091a2ebea60fd14386522e5ebe24c7efd8812bd"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=CVE-2026-120782].description",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/microsoft/vscode/security/advisories/GHSA-w9fm-7vcm-cvq4"
+      ],
+      "value_sha256": "0fb597acd8efd777480ef812bb5848b43ca05e91cb9294c8320e0939e905ab0d"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=CVE-2026-120782].notes",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/microsoft/vscode/security/advisories/GHSA-w9fm-7vcm-cvq4"
+      ],
+      "value_sha256": "ec42afa31dc55e64a34c7f86e71fe14432e66432cc3af52f965de0a3dae05436"
+    },
+    {
+      "classification": "UNKNOWN",
       "field_path": "cve_database[id=CVE-2026-12537].description",
       "required_action": "No source locator is available. Record the source and rights evidence, then rewrite independently, obtain permission, or remove.",
       "review_state": "UNREVIEWED",
@@ -1691,6 +1791,26 @@
       "review_state": "UNREVIEWED",
       "source_locators": [],
       "value_sha256": "66a7696da50409668b4ab459a16d71c89f9d3c3bdfb87bd21f25d9ce5256fb15"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=CVE-2026-134492].description",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-3rxj-6jhw-qfv7"
+      ],
+      "value_sha256": "caabca19bd1f0c79f8f06feb8c196db9da4b59d29a7cb3e26fe9df68a8e21aa4"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=CVE-2026-134492].notes",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-3rxj-6jhw-qfv7"
+      ],
+      "value_sha256": "1e8564ccad3fe166b383d0392c4665b38bbfcdf6cb4780d618479577f419cab2"
     },
     {
       "classification": "UNKNOWN",
@@ -3772,6 +3892,66 @@
     },
     {
       "classification": "UNKNOWN",
+      "field_path": "cve_database[id=CVE-2026-83816].description",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/codewhale-hq/Codewhale/security/advisories/GHSA-3mgh-93r5-r7jf"
+      ],
+      "value_sha256": "ac2875b50d684a9198479295e4c7d199aaae4e6509ec8684c87bd1bc51265e9e"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=CVE-2026-83816].notes",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/codewhale-hq/Codewhale/security/advisories/GHSA-3mgh-93r5-r7jf"
+      ],
+      "value_sha256": "1a8846e675f5fc1d03e89c3d03b279a661db1a8a1936f8b77842d46c2e081d77"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=CVE-2026-83817].description",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/codewhale-hq/Codewhale/security/advisories/GHSA-8hp3-xxrg-v9c8"
+      ],
+      "value_sha256": "17c8c5cc32c8186c4de265ca942b863c29350105e1a8816873688d6bd0a68f57"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=CVE-2026-83817].notes",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/codewhale-hq/Codewhale/security/advisories/GHSA-8hp3-xxrg-v9c8"
+      ],
+      "value_sha256": "4e438ebb182b2e55680e25433ef2e602375a0095d944363b30a506b980b4692c"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=CVE-2026-83953].description",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83953"
+      ],
+      "value_sha256": "0e3f421abe75f4de5b1e96ea9e61ef37b054d95cb8d591688e87e1dfe91a5e47"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=CVE-2026-83953].notes",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83953"
+      ],
+      "value_sha256": "d368c314fc185d2bb338af62e8bb5bbfc9fdbc41147bf84f990e2abb1738c209"
+    },
+    {
+      "classification": "UNKNOWN",
       "field_path": "cve_database[id=CVE-2026-84317].description",
       "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
       "review_state": "UNREVIEWED",
@@ -4042,6 +4222,86 @@
     },
     {
       "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-38j4-j742-j7r3].description",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-38j4-j742-j7r3"
+      ],
+      "value_sha256": "6e0be0a6bca319fb480837a6b1ee6843d57cd782b32fcbb02c83d09496abb75a"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-38j4-j742-j7r3].notes",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-38j4-j742-j7r3"
+      ],
+      "value_sha256": "d368c314fc185d2bb338af62e8bb5bbfc9fdbc41147bf84f990e2abb1738c209"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-3whj-m8jj-x97q].description",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-3whj-m8jj-x97q"
+      ],
+      "value_sha256": "ef2103f9dc97a9118999f22afc3c85425691746ccf234b7b800c8621f4f8d1d5"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-3whj-m8jj-x97q].notes",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-3whj-m8jj-x97q"
+      ],
+      "value_sha256": "d368c314fc185d2bb338af62e8bb5bbfc9fdbc41147bf84f990e2abb1738c209"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-3xgv-mvj6-g78r].description",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/modelcontextprotocol/inspector/security/advisories/GHSA-3xgv-mvj6-g78r"
+      ],
+      "value_sha256": "7bdc60a34009bed47c04153a5732ce3ee8cc9d005bbaee320ea8b454eda0eed6"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-3xgv-mvj6-g78r].notes",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/modelcontextprotocol/inspector/security/advisories/GHSA-3xgv-mvj6-g78r"
+      ],
+      "value_sha256": "d368c314fc185d2bb338af62e8bb5bbfc9fdbc41147bf84f990e2abb1738c209"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-48j5-hj63-c82c].description",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-48j5-hj63-c82c"
+      ],
+      "value_sha256": "f097bcae73ce98a0e46769f65d7a5aba4da96525e42af69366688409d472e600"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-48j5-hj63-c82c].notes",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-48j5-hj63-c82c"
+      ],
+      "value_sha256": "d368c314fc185d2bb338af62e8bb5bbfc9fdbc41147bf84f990e2abb1738c209"
+    },
+    {
+      "classification": "UNKNOWN",
       "field_path": "cve_database[id=GHSA-4mfg-r38w-w8fg].description",
       "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
       "review_state": "UNREVIEWED",
@@ -4059,6 +4319,26 @@
         "https://github.com/starman69/mcp-sanitizer/security/advisories/GHSA-4mfg-r38w-w8fg"
       ],
       "value_sha256": "86d52092656a9c9af9c7a5bef244e4caf2e1df3581f563d6f786cc00485a93af"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-5572-x678-xmv8].description",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/modelcontextprotocol/inspector/security/advisories/GHSA-5572-x678-xmv8"
+      ],
+      "value_sha256": "e9e7c7435beca43244def128a3b36a075d005ab361b41922b0d1c16ce1a9e151"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-5572-x678-xmv8].notes",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/modelcontextprotocol/inspector/security/advisories/GHSA-5572-x678-xmv8"
+      ],
+      "value_sha256": "d368c314fc185d2bb338af62e8bb5bbfc9fdbc41147bf84f990e2abb1738c209"
     },
     {
       "classification": "UNKNOWN",
@@ -4102,6 +4382,106 @@
     },
     {
       "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-5pwg-5xfw-x322].description",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-5pwg-5xfw-x322"
+      ],
+      "value_sha256": "04ee6f98820f9f30cefcd3b3eaffbb7d92871d4b64f763112d41314286acdc6c"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-5pwg-5xfw-x322].notes",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-5pwg-5xfw-x322"
+      ],
+      "value_sha256": "d368c314fc185d2bb338af62e8bb5bbfc9fdbc41147bf84f990e2abb1738c209"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-5wxh-cqfc-g442].description",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/modelcontextprotocol/registry/security/advisories/GHSA-5wxh-cqfc-g442"
+      ],
+      "value_sha256": "28a7bbef9bbbfc66565dd24d299afb13008face26230fa7ba20734924f5c53e4"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-5wxh-cqfc-g442].notes",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/modelcontextprotocol/registry/security/advisories/GHSA-5wxh-cqfc-g442"
+      ],
+      "value_sha256": "d368c314fc185d2bb338af62e8bb5bbfc9fdbc41147bf84f990e2abb1738c209"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-63qw-32rh-g9jv].description",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/modelcontextprotocol/registry/security/advisories/GHSA-63qw-32rh-g9jv"
+      ],
+      "value_sha256": "a3fe321e939f525135f0f35ed20b958d27875ee04aa856cfe472c7aef43291c8"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-63qw-32rh-g9jv].notes",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/modelcontextprotocol/registry/security/advisories/GHSA-63qw-32rh-g9jv"
+      ],
+      "value_sha256": "d368c314fc185d2bb338af62e8bb5bbfc9fdbc41147bf84f990e2abb1738c209"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-6663-fm5v-gqm5].description",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-6663-fm5v-gqm5"
+      ],
+      "value_sha256": "64d10e33c27e846fa3c51850ca32c1cf053090b62097943413650fd317efa990"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-6663-fm5v-gqm5].notes",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-6663-fm5v-gqm5"
+      ],
+      "value_sha256": "d368c314fc185d2bb338af62e8bb5bbfc9fdbc41147bf84f990e2abb1738c209"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-6hqx-gqrx-c5r2].description",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-6hqx-gqrx-c5r2"
+      ],
+      "value_sha256": "2caa6ed6146895d627f74cb197e40ca78d7811507a564ade39dba4ffc3d044ed"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-6hqx-gqrx-c5r2].notes",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-6hqx-gqrx-c5r2"
+      ],
+      "value_sha256": "d368c314fc185d2bb338af62e8bb5bbfc9fdbc41147bf84f990e2abb1738c209"
+    },
+    {
+      "classification": "UNKNOWN",
       "field_path": "cve_database[id=GHSA-6prh-2h8m-c8cw].description",
       "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
       "review_state": "UNREVIEWED",
@@ -4119,6 +4499,66 @@
         "https://github.com/modelcontextprotocol/typescript-sdk/security/advisories/GHSA-6prh-2h8m-c8cw"
       ],
       "value_sha256": "d13d7d30c1d0106800b18ce57e0ffa6285bc9d445902e5aab373e1b975f8d177"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-6whf-f7gm-x9cg].description",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/modelcontextprotocol/registry/security/advisories/GHSA-6whf-f7gm-x9cg"
+      ],
+      "value_sha256": "6f1449338582a2976541386e93f9d30c5efd208c5c003f547090e68aba07bf72"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-6whf-f7gm-x9cg].notes",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/modelcontextprotocol/registry/security/advisories/GHSA-6whf-f7gm-x9cg"
+      ],
+      "value_sha256": "d368c314fc185d2bb338af62e8bb5bbfc9fdbc41147bf84f990e2abb1738c209"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-78c8-3jhx-5mg7].description",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/PrefectHQ/fastmcp/security/advisories/GHSA-78c8-3jhx-5mg7"
+      ],
+      "value_sha256": "dc5eed7e658e824008897a174de215eb5274524823c935b18e63d0388a5f04e1"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-78c8-3jhx-5mg7].notes",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/PrefectHQ/fastmcp/security/advisories/GHSA-78c8-3jhx-5mg7"
+      ],
+      "value_sha256": "d368c314fc185d2bb338af62e8bb5bbfc9fdbc41147bf84f990e2abb1738c209"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-7m4x-rv66-mxhh].description",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-7m4x-rv66-mxhh"
+      ],
+      "value_sha256": "4b8b88c100b3721d8ab3d3f46d75d5bc73bddf658b044676d13388402a138a60"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-7m4x-rv66-mxhh].notes",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-7m4x-rv66-mxhh"
+      ],
+      "value_sha256": "d368c314fc185d2bb338af62e8bb5bbfc9fdbc41147bf84f990e2abb1738c209"
     },
     {
       "classification": "UNKNOWN",
@@ -4162,6 +4602,46 @@
     },
     {
       "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-87qg-cmw8-jc5m].description",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-87qg-cmw8-jc5m"
+      ],
+      "value_sha256": "aee8d7f4d2fbb22e9d9d502ef9a5d9648eaa7d9d08735c8bde5f855f26e6ef22"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-87qg-cmw8-jc5m].notes",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-87qg-cmw8-jc5m"
+      ],
+      "value_sha256": "d368c314fc185d2bb338af62e8bb5bbfc9fdbc41147bf84f990e2abb1738c209"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-8wv7-r664-7594].description",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-8wv7-r664-7594"
+      ],
+      "value_sha256": "e30ae3ef506cbd4d6cd0b108746606f8a1e92eef05b96154719ca0670581ff25"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-8wv7-r664-7594].notes",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-8wv7-r664-7594"
+      ],
+      "value_sha256": "d368c314fc185d2bb338af62e8bb5bbfc9fdbc41147bf84f990e2abb1738c209"
+    },
+    {
+      "classification": "UNKNOWN",
       "field_path": "cve_database[id=GHSA-953h-535j-jg2v].description",
       "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
       "review_state": "UNREVIEWED",
@@ -4179,6 +4659,106 @@
         "https://github.com/theagentrouter/agent-router/security/advisories/GHSA-953h-535j-jg2v"
       ],
       "value_sha256": "3390a9217f1b73d3c5d3208d4eb05fe6e1358adc61c5099b7de4069db394b623"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-9vjp-x34c-xg6v].description",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-9vjp-x34c-xg6v"
+      ],
+      "value_sha256": "237098bc47b5890bdfc2ef26907eeab35e4bcf02e4f4884e8eda98cfc167604b"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-9vjp-x34c-xg6v].notes",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-9vjp-x34c-xg6v"
+      ],
+      "value_sha256": "d368c314fc185d2bb338af62e8bb5bbfc9fdbc41147bf84f990e2abb1738c209"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-9w48-x22j-rrm7].description",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/modelcontextprotocol/inspector/security/advisories/GHSA-9w48-x22j-rrm7"
+      ],
+      "value_sha256": "c52803e6d419e5ed53525467364280ea605868d4808c310c33a987d57ab50a99"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-9w48-x22j-rrm7].notes",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/modelcontextprotocol/inspector/security/advisories/GHSA-9w48-x22j-rrm7"
+      ],
+      "value_sha256": "d368c314fc185d2bb338af62e8bb5bbfc9fdbc41147bf84f990e2abb1738c209"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-c9f9-cp8h-jcj5].description",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/modelcontextprotocol/rust-sdk/security/advisories/GHSA-c9f9-cp8h-jcj5"
+      ],
+      "value_sha256": "04797336dfba50d7ebb23adde8a54b5780194c6938bd0fd498b282fbf7768b81"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-c9f9-cp8h-jcj5].notes",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/modelcontextprotocol/rust-sdk/security/advisories/GHSA-c9f9-cp8h-jcj5"
+      ],
+      "value_sha256": "d368c314fc185d2bb338af62e8bb5bbfc9fdbc41147bf84f990e2abb1738c209"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-f33v-89w7-f9vc].description",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-f33v-89w7-f9vc"
+      ],
+      "value_sha256": "3e8067233db40a9bda6d56e6293ac3d3a9037acc38750a12f2e1ca68dc2fc4b0"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-f33v-89w7-f9vc].notes",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-f33v-89w7-f9vc"
+      ],
+      "value_sha256": "d368c314fc185d2bb338af62e8bb5bbfc9fdbc41147bf84f990e2abb1738c209"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-f4rf-6ghj-mhr6].description",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/modelcontextprotocol/php-sdk/security/advisories/GHSA-f4rf-6ghj-mhr6"
+      ],
+      "value_sha256": "5c0cd31833f91b769ebbbe47d0fc5e9456a07cbed14a53096daada2820dee8da"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-f4rf-6ghj-mhr6].notes",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/modelcontextprotocol/php-sdk/security/advisories/GHSA-f4rf-6ghj-mhr6"
+      ],
+      "value_sha256": "d368c314fc185d2bb338af62e8bb5bbfc9fdbc41147bf84f990e2abb1738c209"
     },
     {
       "classification": "UNKNOWN",
@@ -4202,6 +4782,26 @@
     },
     {
       "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-f9hh-cmx9-2f23].description",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-f9hh-cmx9-2f23"
+      ],
+      "value_sha256": "61b471e055570b420c385121ef8a306a9c4e25343fe03570ed2257970da15e69"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-f9hh-cmx9-2f23].notes",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-f9hh-cmx9-2f23"
+      ],
+      "value_sha256": "d368c314fc185d2bb338af62e8bb5bbfc9fdbc41147bf84f990e2abb1738c209"
+    },
+    {
+      "classification": "UNKNOWN",
       "field_path": "cve_database[id=GHSA-fmmv-w9g8-j3gc].description",
       "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
       "review_state": "UNREVIEWED",
@@ -4219,6 +4819,166 @@
         "https://github.com/modelcontextprotocol/python-sdk/security/advisories/GHSA-fmmv-w9g8-j3gc"
       ],
       "value_sha256": "d4a8e6acd1cb150438f8689a8ec54b47e47f65321402ec462fa027349fd1527f"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-fvg8-f358-w2c8].description",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/modelcontextprotocol/inspector/security/advisories/GHSA-fvg8-f358-w2c8"
+      ],
+      "value_sha256": "313c487d1c2c87be0feb48d98af97b621ed274c6ab1ecc519485d4d210e21200"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-fvg8-f358-w2c8].notes",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/modelcontextprotocol/inspector/security/advisories/GHSA-fvg8-f358-w2c8"
+      ],
+      "value_sha256": "d368c314fc185d2bb338af62e8bb5bbfc9fdbc41147bf84f990e2abb1738c209"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-g7v6-hfx3-8rv6].description",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-g7v6-hfx3-8rv6"
+      ],
+      "value_sha256": "7254d13f28da43e8135a8c093461994574dcf46acff0c6b8519c9d31a774bbe7"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-g7v6-hfx3-8rv6].notes",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-g7v6-hfx3-8rv6"
+      ],
+      "value_sha256": "d368c314fc185d2bb338af62e8bb5bbfc9fdbc41147bf84f990e2abb1738c209"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-gghq-332h-wjmj].description",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/modelcontextprotocol/registry/security/advisories/GHSA-gghq-332h-wjmj"
+      ],
+      "value_sha256": "b309ce0ed97239ebb50b0c30c23905fb222fadc71d016f27bf31f5eb7293aafe"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-gghq-332h-wjmj].notes",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/modelcontextprotocol/registry/security/advisories/GHSA-gghq-332h-wjmj"
+      ],
+      "value_sha256": "d368c314fc185d2bb338af62e8bb5bbfc9fdbc41147bf84f990e2abb1738c209"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-h2g3-rwxm-xfm3].description",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-h2g3-rwxm-xfm3"
+      ],
+      "value_sha256": "90d21b08ec8e14ac5cbd30b1be3eb7d0c825cadff26ec995157b70a5e0ea4a41"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-h2g3-rwxm-xfm3].notes",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-h2g3-rwxm-xfm3"
+      ],
+      "value_sha256": "d368c314fc185d2bb338af62e8bb5bbfc9fdbc41147bf84f990e2abb1738c209"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-h327-wjfh-fpwr].description",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/modelcontextprotocol/registry/security/advisories/GHSA-h327-wjfh-fpwr"
+      ],
+      "value_sha256": "2ecfa95acbad72b53640c02d23f73f587f20878a8c8109200f1ec72a4ec7bdcb"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-h327-wjfh-fpwr].notes",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/modelcontextprotocol/registry/security/advisories/GHSA-h327-wjfh-fpwr"
+      ],
+      "value_sha256": "d368c314fc185d2bb338af62e8bb5bbfc9fdbc41147bf84f990e2abb1738c209"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-h9j8-vj8g-v3gg].description",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/modelcontextprotocol/inspector/security/advisories/GHSA-h9j8-vj8g-v3gg"
+      ],
+      "value_sha256": "2a16a304300a2c5f025e89ee8c032f6ae1d989fb92d846da217aa5861a273f1a"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-h9j8-vj8g-v3gg].notes",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/modelcontextprotocol/inspector/security/advisories/GHSA-h9j8-vj8g-v3gg"
+      ],
+      "value_sha256": "d368c314fc185d2bb338af62e8bb5bbfc9fdbc41147bf84f990e2abb1738c209"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-hmqx-f27x-7xgw].description",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/modelcontextprotocol/registry/security/advisories/GHSA-hmqx-f27x-7xgw"
+      ],
+      "value_sha256": "07611d20bd91c4249699446a5e6ca297c6a0410c938dc608f0eb15714408720e"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-hmqx-f27x-7xgw].notes",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/modelcontextprotocol/registry/security/advisories/GHSA-hmqx-f27x-7xgw"
+      ],
+      "value_sha256": "d368c314fc185d2bb338af62e8bb5bbfc9fdbc41147bf84f990e2abb1738c209"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-j58f-3f5r-956h].description",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/zed-industries/zed/security/advisories/GHSA-j58f-3f5r-956h"
+      ],
+      "value_sha256": "4eace573666d57c33e6ef8dac24a234e2f7ad66bc86139e0671c5b167354f5d7"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-j58f-3f5r-956h].notes",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/zed-industries/zed/security/advisories/GHSA-j58f-3f5r-956h"
+      ],
+      "value_sha256": "d368c314fc185d2bb338af62e8bb5bbfc9fdbc41147bf84f990e2abb1738c209"
     },
     {
       "classification": "UNKNOWN",
@@ -4242,6 +5002,66 @@
     },
     {
       "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-p9cv-8g75-4xcg].description",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-p9cv-8g75-4xcg"
+      ],
+      "value_sha256": "05accbb3fc8b546391f3a6c5691e01757935d8fc0ef9acc6eec95e21406648f1"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-p9cv-8g75-4xcg].notes",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-p9cv-8g75-4xcg"
+      ],
+      "value_sha256": "d368c314fc185d2bb338af62e8bb5bbfc9fdbc41147bf84f990e2abb1738c209"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-pm7p-vphh-2cg7].description",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-pm7p-vphh-2cg7"
+      ],
+      "value_sha256": "4f52f0cdb4abdc8050914648055a439219f5ca767ecf726e18d86aae8fea14ef"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-pm7p-vphh-2cg7].notes",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-pm7p-vphh-2cg7"
+      ],
+      "value_sha256": "d368c314fc185d2bb338af62e8bb5bbfc9fdbc41147bf84f990e2abb1738c209"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-pp85-586h-2m95].description",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/modelcontextprotocol/inspector/security/advisories/GHSA-pp85-586h-2m95"
+      ],
+      "value_sha256": "55cb1e684449aa2973576b984ca1226e8323e894c919c5963624a7046712d058"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-pp85-586h-2m95].notes",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/modelcontextprotocol/inspector/security/advisories/GHSA-pp85-586h-2m95"
+      ],
+      "value_sha256": "d368c314fc185d2bb338af62e8bb5bbfc9fdbc41147bf84f990e2abb1738c209"
+    },
+    {
+      "classification": "UNKNOWN",
       "field_path": "cve_database[id=GHSA-pr6h-vr44-xq8j].description",
       "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
       "review_state": "UNREVIEWED",
@@ -4262,6 +5082,46 @@
     },
     {
       "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-q74p-4wrc-q7w6].description",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-q74p-4wrc-q7w6"
+      ],
+      "value_sha256": "bf2fa2eccf3e7be36b5ecccebd56a6c7bb2b7eee3b78e34e8cf2faf071a22b7b"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-q74p-4wrc-q7w6].notes",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-q74p-4wrc-q7w6"
+      ],
+      "value_sha256": "d368c314fc185d2bb338af62e8bb5bbfc9fdbc41147bf84f990e2abb1738c209"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-qf89-h82f-h5r5].description",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-qf89-h82f-h5r5"
+      ],
+      "value_sha256": "d53ab0119af9e5308ccdc535839a491ff82561ac4b4fa700c985279925630e00"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-qf89-h82f-h5r5].notes",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-qf89-h82f-h5r5"
+      ],
+      "value_sha256": "d368c314fc185d2bb338af62e8bb5bbfc9fdbc41147bf84f990e2abb1738c209"
+    },
+    {
+      "classification": "UNKNOWN",
       "field_path": "cve_database[id=GHSA-qx49-fqc8-xw99].description",
       "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
       "review_state": "UNREVIEWED",
@@ -4278,7 +5138,47 @@
       "source_locators": [
         "https://github.com/modelcontextprotocol/python-sdk/security/advisories/GHSA-qx49-fqc8-xw99"
       ],
-      "value_sha256": "81220a210d0f9c085cbde00ec362d62ca13fb819c5e7f968767dbfb65284f691"
+      "value_sha256": "96bbb0a6a7abefea72167788ee81d77cbc29be4f442b172c31f31b7a585396e0"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-r2q8-f657-4r56].description",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-r2q8-f657-4r56"
+      ],
+      "value_sha256": "f15e1f78fd9749257c69ebd48955670424701a1d10b7e041d2bef03d70e809c5"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-r2q8-f657-4r56].notes",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-r2q8-f657-4r56"
+      ],
+      "value_sha256": "d368c314fc185d2bb338af62e8bb5bbfc9fdbc41147bf84f990e2abb1738c209"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-rq2p-q7c4-6g27].description",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-rq2p-q7c4-6g27"
+      ],
+      "value_sha256": "dee2d835d28b14ff2279cb74d8aac34db158678f90b1c56faf7902c061b3f60f"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-rq2p-q7c4-6g27].notes",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-rq2p-q7c4-6g27"
+      ],
+      "value_sha256": "d368c314fc185d2bb338af62e8bb5bbfc9fdbc41147bf84f990e2abb1738c209"
     },
     {
       "classification": "UNKNOWN",
@@ -4302,6 +5202,46 @@
     },
     {
       "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-rwv7-mh2c-ff2p].description",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/modelcontextprotocol/inspector/security/advisories/GHSA-rwv7-mh2c-ff2p"
+      ],
+      "value_sha256": "63f7a9dfbe689f1becb5e4c5e98e8f016d94dd086a1ac5f34417dec37af7dd20"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-rwv7-mh2c-ff2p].notes",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/modelcontextprotocol/inspector/security/advisories/GHSA-rwv7-mh2c-ff2p"
+      ],
+      "value_sha256": "d368c314fc185d2bb338af62e8bb5bbfc9fdbc41147bf84f990e2abb1738c209"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-rxhc-fwc2-57jq].description",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/modelcontextprotocol/registry/security/advisories/GHSA-rxhc-fwc2-57jq"
+      ],
+      "value_sha256": "1219b829b861e519177c88ebbe7e301be933f8379bbada103fdad600f9d98883"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-rxhc-fwc2-57jq].notes",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/modelcontextprotocol/registry/security/advisories/GHSA-rxhc-fwc2-57jq"
+      ],
+      "value_sha256": "d368c314fc185d2bb338af62e8bb5bbfc9fdbc41147bf84f990e2abb1738c209"
+    },
+    {
+      "classification": "UNKNOWN",
       "field_path": "cve_database[id=GHSA-v234-4jrq-mgg6].description",
       "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
       "review_state": "UNREVIEWED",
@@ -4322,6 +5262,46 @@
     },
     {
       "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-v2gx-m79c-pvxj].description",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/modelcontextprotocol/inspector/security/advisories/GHSA-v2gx-m79c-pvxj"
+      ],
+      "value_sha256": "c1b0ed19e11c952986c08e4a1375285c0ba82a9587d6af7bc96f0e096c3f9ad1"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-v2gx-m79c-pvxj].notes",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/modelcontextprotocol/inspector/security/advisories/GHSA-v2gx-m79c-pvxj"
+      ],
+      "value_sha256": "d368c314fc185d2bb338af62e8bb5bbfc9fdbc41147bf84f990e2abb1738c209"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-v3gx-9qjq-qw99].description",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/modelcontextprotocol/registry/security/advisories/GHSA-v3gx-9qjq-qw99"
+      ],
+      "value_sha256": "c5be1977ff0b92d2e0e25c7c30bcdda8d45ffefe6922853527fb18409acd721f"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-v3gx-9qjq-qw99].notes",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/modelcontextprotocol/registry/security/advisories/GHSA-v3gx-9qjq-qw99"
+      ],
+      "value_sha256": "d368c314fc185d2bb338af62e8bb5bbfc9fdbc41147bf84f990e2abb1738c209"
+    },
+    {
+      "classification": "UNKNOWN",
       "field_path": "cve_database[id=GHSA-vqqp-x5qm-5qp4].description",
       "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
       "review_state": "UNREVIEWED",
@@ -4339,6 +5319,46 @@
         "https://github.com/PrefectHQ/fastmcp/security/advisories/GHSA-vqqp-x5qm-5qp4"
       ],
       "value_sha256": "0e13d149069817983959c1a0bce966c71b29033bc0d9626cebc6931fdf88a48d"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-wqm4-g6j3-7272].description",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/modelcontextprotocol/registry/security/advisories/GHSA-wqm4-g6j3-7272"
+      ],
+      "value_sha256": "0cd9ed367f22c3d6a506aa649ea1b6be8046fd93ae3ee20623adc479d4675a60"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-wqm4-g6j3-7272].notes",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/modelcontextprotocol/registry/security/advisories/GHSA-wqm4-g6j3-7272"
+      ],
+      "value_sha256": "d368c314fc185d2bb338af62e8bb5bbfc9fdbc41147bf84f990e2abb1738c209"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-wvv2-676g-r57j].description",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-wvv2-676g-r57j"
+      ],
+      "value_sha256": "eda1c296a623f44909bbb65950219674c7708b6e36e737a03761203f2b18b5b4"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "cve_database[id=GHSA-wvv2-676g-r57j].notes",
+      "required_action": "Compare the cited source, document independent authorship or permission, then rewrite independently or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [
+        "https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-wvv2-676g-r57j"
+      ],
+      "value_sha256": "d368c314fc185d2bb338af62e8bb5bbfc9fdbc41147bf84f990e2abb1738c209"
     },
     {
       "classification": "UNKNOWN",
@@ -4690,6 +5710,22 @@
     },
     {
       "classification": "UNKNOWN",
+      "field_path": "iocs.c2_ips[ip=145.63.134%5B.%5D94].notes",
+      "required_action": "No source locator is available. Record the source and rights evidence, then rewrite independently, obtain permission, or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [],
+      "value_sha256": "813e9cadbd6fb35b34bdf88c7e5439433b3bb23d8e25e27b442c26ea72132a62"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "iocs.c2_ips[ip=192.162.199%5B.%5D167].notes",
+      "required_action": "No source locator is available. Record the source and rights evidence, then rewrite independently, obtain permission, or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [],
+      "value_sha256": "b3149c57c0159ef1b9e500760b71277a09bfbb1c245e47de7bd687d54b4cc423"
+    },
+    {
+      "classification": "UNKNOWN",
       "field_path": "iocs.c2_ips[ip=213.176.72%5B.%5D200].notes",
       "required_action": "No source locator is available. Record the source and rights evidence, then rewrite independently, obtain permission, or remove.",
       "review_state": "UNREVIEWED",
@@ -4785,6 +5821,182 @@
         "https://snyk.io/blog/toxicskills-malicious-ai-agent-skills-clawhub/"
       ],
       "value_sha256": "6b1063863ffd8bcb9570bd605caa878de3daeb9b6798a99320a034b617c3ae2f"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "iocs.github_repos[repo=hxxps%3A%2F%2Fgithub%5B.%5Dcom%2FConcordiaDev%2Ftheme_saimaniq].notes",
+      "required_action": "No source locator is available. Record the source and rights evidence, then rewrite independently, obtain permission, or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [],
+      "value_sha256": "d818e68782c8cfa00211e5cef02c465650e4087fa5e71e0a2f8e134a19907de3"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "iocs.github_repos[repo=hxxps%3A%2F%2Fgithub%5B.%5Dcom%2FImanilom%2Fbaraja-coffe].notes",
+      "required_action": "No source locator is available. Record the source and rights evidence, then rewrite independently, obtain permission, or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [],
+      "value_sha256": "d818e68782c8cfa00211e5cef02c465650e4087fa5e71e0a2f8e134a19907de3"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "iocs.github_repos[repo=hxxps%3A%2F%2Fgithub%5B.%5Dcom%2FMalala-Tour-Indonesia%2FMalala-Tour-Indonesia.github.io].notes",
+      "required_action": "No source locator is available. Record the source and rights evidence, then rewrite independently, obtain permission, or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [],
+      "value_sha256": "d818e68782c8cfa00211e5cef02c465650e4087fa5e71e0a2f8e134a19907de3"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "iocs.github_repos[repo=hxxps%3A%2F%2Fgithub%5B.%5Dcom%2Fahmadtohar9%2Frestomoiz].notes",
+      "required_action": "No source locator is available. Record the source and rights evidence, then rewrite independently, obtain permission, or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [],
+      "value_sha256": "d818e68782c8cfa00211e5cef02c465650e4087fa5e71e0a2f8e134a19907de3"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "iocs.github_repos[repo=hxxps%3A%2F%2Fgithub%5B.%5Dcom%2Fbajoebel%2Fkkpatip].notes",
+      "required_action": "No source locator is available. Record the source and rights evidence, then rewrite independently, obtain permission, or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [],
+      "value_sha256": "d818e68782c8cfa00211e5cef02c465650e4087fa5e71e0a2f8e134a19907de3"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "iocs.github_repos[repo=hxxps%3A%2F%2Fgithub%5B.%5Dcom%2Fclaudiohernanbesada%2Fxenios.api].notes",
+      "required_action": "No source locator is available. Record the source and rights evidence, then rewrite independently, obtain permission, or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [],
+      "value_sha256": "d818e68782c8cfa00211e5cef02c465650e4087fa5e71e0a2f8e134a19907de3"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "iocs.github_repos[repo=hxxps%3A%2F%2Fgithub%5B.%5Dcom%2Fejaaduipitara%2Fcontent-service].notes",
+      "required_action": "No source locator is available. Record the source and rights evidence, then rewrite independently, obtain permission, or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [],
+      "value_sha256": "d818e68782c8cfa00211e5cef02c465650e4087fa5e71e0a2f8e134a19907de3"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "iocs.github_repos[repo=hxxps%3A%2F%2Fgithub%5B.%5Dcom%2Fejaaduipitara%2Fdjp-devops].notes",
+      "required_action": "No source locator is available. Record the source and rights evidence, then rewrite independently, obtain permission, or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [],
+      "value_sha256": "d818e68782c8cfa00211e5cef02c465650e4087fa5e71e0a2f8e134a19907de3"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "iocs.github_repos[repo=hxxps%3A%2F%2Fgithub%5B.%5Dcom%2Fejaaduipitara%2Fwhatsapp-bot].notes",
+      "required_action": "No source locator is available. Record the source and rights evidence, then rewrite independently, obtain permission, or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [],
+      "value_sha256": "d818e68782c8cfa00211e5cef02c465650e4087fa5e71e0a2f8e134a19907de3"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "iocs.github_repos[repo=hxxps%3A%2F%2Fgithub%5B.%5Dcom%2Fitsunai%2Fdocker-php-fpm].notes",
+      "required_action": "No source locator is available. Record the source and rights evidence, then rewrite independently, obtain permission, or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [],
+      "value_sha256": "d818e68782c8cfa00211e5cef02c465650e4087fa5e71e0a2f8e134a19907de3"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "iocs.github_repos[repo=hxxps%3A%2F%2Fgithub%5B.%5Dcom%2Fitsunai%2Fpassport_auth_server].notes",
+      "required_action": "No source locator is available. Record the source and rights evidence, then rewrite independently, obtain permission, or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [],
+      "value_sha256": "d818e68782c8cfa00211e5cef02c465650e4087fa5e71e0a2f8e134a19907de3"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "iocs.github_repos[repo=hxxps%3A%2F%2Fgithub%5B.%5Dcom%2Fjulieth333%2Fcampustech].notes",
+      "required_action": "No source locator is available. Record the source and rights evidence, then rewrite independently, obtain permission, or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [],
+      "value_sha256": "d818e68782c8cfa00211e5cef02c465650e4087fa5e71e0a2f8e134a19907de3"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "iocs.github_repos[repo=hxxps%3A%2F%2Fgithub%5B.%5Dcom%2Fmadolee%2Fda].notes",
+      "required_action": "No source locator is available. Record the source and rights evidence, then rewrite independently, obtain permission, or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [],
+      "value_sha256": "d818e68782c8cfa00211e5cef02c465650e4087fa5e71e0a2f8e134a19907de3"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "iocs.github_repos[repo=hxxps%3A%2F%2Fgithub%5B.%5Dcom%2Frkamphuis012-hub%2Fsr-pilot-codex-test].notes",
+      "required_action": "No source locator is available. Record the source and rights evidence, then rewrite independently, obtain permission, or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [],
+      "value_sha256": "d818e68782c8cfa00211e5cef02c465650e4087fa5e71e0a2f8e134a19907de3"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "iocs.github_repos[repo=hxxps%3A%2F%2Fgithub%5B.%5Dcom%2Ftobias94-design%2Fgymtracker].notes",
+      "required_action": "No source locator is available. Record the source and rights evidence, then rewrite independently, obtain permission, or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [],
+      "value_sha256": "d818e68782c8cfa00211e5cef02c465650e4087fa5e71e0a2f8e134a19907de3"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "iocs.github_repos[repo=hxxps%3A%2F%2Fgithub%5B.%5Dcom%2Ftobias94-design%2Fs-valentine].notes",
+      "required_action": "No source locator is available. Record the source and rights evidence, then rewrite independently, obtain permission, or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [],
+      "value_sha256": "d818e68782c8cfa00211e5cef02c465650e4087fa5e71e0a2f8e134a19907de3"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "iocs.github_repos[repo=hxxps%3A%2F%2Fgithub%5B.%5Dcom%2Ftobias94-design%2Fsignage].notes",
+      "required_action": "No source locator is available. Record the source and rights evidence, then rewrite independently, obtain permission, or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [],
+      "value_sha256": "d818e68782c8cfa00211e5cef02c465650e4087fa5e71e0a2f8e134a19907de3"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "iocs.github_repos[repo=hxxps%3A%2F%2Fgithub%5B.%5Dcom%2Ftoray%2FQiniuSDK-lib].notes",
+      "required_action": "No source locator is available. Record the source and rights evidence, then rewrite independently, obtain permission, or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [],
+      "value_sha256": "d818e68782c8cfa00211e5cef02c465650e4087fa5e71e0a2f8e134a19907de3"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "iocs.github_repos[repo=hxxps%3A%2F%2Fgithub%5B.%5Dcom%2Ftoray%2FRainbow-lib].notes",
+      "required_action": "No source locator is available. Record the source and rights evidence, then rewrite independently, obtain permission, or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [],
+      "value_sha256": "d818e68782c8cfa00211e5cef02c465650e4087fa5e71e0a2f8e134a19907de3"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "iocs.github_repos[repo=hxxps%3A%2F%2Fgithub%5B.%5Dcom%2Ftoray%2FXiamiSDK-lib].notes",
+      "required_action": "No source locator is available. Record the source and rights evidence, then rewrite independently, obtain permission, or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [],
+      "value_sha256": "d818e68782c8cfa00211e5cef02c465650e4087fa5e71e0a2f8e134a19907de3"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "iocs.github_repos[repo=hxxps%3A%2F%2Fgithub%5B.%5Dcom%2Ftoray%2FtorayUtils-lib].notes",
+      "required_action": "No source locator is available. Record the source and rights evidence, then rewrite independently, obtain permission, or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [],
+      "value_sha256": "d818e68782c8cfa00211e5cef02c465650e4087fa5e71e0a2f8e134a19907de3"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "iocs.github_repos[repo=hxxps%3A%2F%2Fgithub%5B.%5Dcom%2Ftoray%2Fwidget-lib].notes",
+      "required_action": "No source locator is available. Record the source and rights evidence, then rewrite independently, obtain permission, or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [],
+      "value_sha256": "d818e68782c8cfa00211e5cef02c465650e4087fa5e71e0a2f8e134a19907de3"
     },
     {
       "classification": "UNKNOWN",
@@ -5073,6 +6285,14 @@
       "review_state": "UNREVIEWED",
       "source_locators": [],
       "value_sha256": "04917c8af3ff10f833d9b9957cbb80e6216f973da52f98b6b1087528183aff97"
+    },
+    {
+      "classification": "UNKNOWN",
+      "field_path": "malicious_skills[name=%40guicai777%2Fmcp-doctor].notes",
+      "required_action": "No source locator is available. Record the source and rights evidence, then rewrite independently, obtain permission, or remove.",
+      "review_state": "UNREVIEWED",
+      "source_locators": [],
+      "value_sha256": "617aa7675594f7b79136f66919d91bc09f4bfdde57e190ed8e38e46e542d79cb"
     },
     {
       "classification": "UNKNOWN",
@@ -6051,7 +7271,7 @@
       "value_sha256": "73b78f2e17a32be437e3bf99a4fe5cca78419a9d6f53bb69c4e90aa62212aef0"
     }
   ],
-  "field_count": 675,
+  "field_count": 802,
   "schema_version": "license-prose-inventory-v1",
-  "source_sha256": "a261882de88ccf288fd135c411ecffec502372d6304d1cce1a2f002b1623237a"
+  "source_sha256": "5c4230c72914b55afe02ae461ca951691b83a796b8425bb6d30a9c16afef54c0"
 }

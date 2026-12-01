@@ -51,13 +51,13 @@ def test_builder_emits_deterministic_valid_public_feed_without_gated_iocs(
     assert payload["schema_version"] == "1"
     assert payload["agentsec"]["version"] == "0.1.0a0"
     assert payload["database"] == {
-        "version": "2.34.0",
-        "updated": "2026-11-05",
+        "version": "2.35.0",
+        "updated": "2026-12-01",
         "record_counts": {
             "attack_techniques": 40,
-            "campaigns": 18,
-            "cves": 243,
-            "malicious_skill_records": 93,
+            "campaigns": 20,
+            "cves": 294,
+            "malicious_skill_records": 94,
         },
     }
     assert payload["landing_metrics"] == {
@@ -67,9 +67,9 @@ def test_builder_emits_deterministic_valid_public_feed_without_gated_iocs(
         "malicious_payloads": 76,
         "skills_scanned": 3984,
     }
-    assert payload["intelligence"]["updated"] == "2026-11-05"
-    assert len(payload["intelligence"]["events"]) == 146
-    assert len(payload["intelligence"]["sources"]) == 165
+    assert payload["intelligence"]["updated"] == "2026-12-01"
+    assert len(payload["intelligence"]["events"]) == 204
+    assert len(payload["intelligence"]["sources"]) == 227
     assert [item["id"] for item in payload["detectors"]] == [
         "clawhavoc-skill",
         "fakegit-archive-lure",

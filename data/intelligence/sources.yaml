@@ -1,6 +1,6 @@
 schema_version: "1"
 kind: sources
-updated: "2026-11-05"
+updated: "2026-12-01"
 sources:
   - id: review-2026-11-ghsa-6xpm-ggf7-wc3p
     title: mcp-remote OS command injection from an untrusted authorization endpoint
@@ -2441,4 +2441,971 @@ sources:
     supports:
       - "Fake GitHub repositories distribute SmartLoader inside ZIP files holding lua51.dll, luajit.exe, userdata.txt and Launcher.bat; the follow-on payload described is Lumma Stealer."
     reviewed_date: "2026-11-05"
+    status: active
+  - id: review-2026-12-ghsa-6hqx-gqrx-c5r2
+    title: mcp-server-git runs programs named by repository Git configuration
+    publisher: Model Context Protocol maintainers
+    url: https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-6hqx-gqrx-c5r2
+    source_type: advisory
+    published_date: '2026-11-11'
+    topics:
+    - mcp
+    - pypi
+    - git
+    supports:
+    - A repository's own Git configuration, core.fsmonitor among other keys, could name a program that the server
+      ran during read-only tool calls, executing code as the server user.
+    - 'Affected: mcp-server-git < 2026.11.11. Patched: 2026.11.11.'
+    reviewed_date: '2026-12-01'
+    status: active
+  - id: review-2026-12-ghsa-q74p-4wrc-q7w6
+    title: mcp-server-git repository confinement bypass through Git alternates and linked worktrees
+    publisher: Model Context Protocol maintainers
+    url: https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-q74p-4wrc-q7w6
+    source_type: advisory
+    published_date: '2026-11-11'
+    topics:
+    - mcp
+    - pypi
+    - git
+    supports:
+    - The --repository restriction could be bypassed through Git alternate object stores or a linked-worktree common
+      directory, an incomplete fix of an earlier advisory.
+    - 'Affected: mcp-server-git >= 2026.10.28, < 2026.11.11. Patched: 2026.11.11.'
+    reviewed_date: '2026-12-01'
+    status: active
+  - id: review-2026-12-ghsa-9vjp-x34c-xg6v
+    title: mcp-server-git runs a command through a config include created during a merge
+    publisher: Model Context Protocol maintainers
+    url: https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-9vjp-x34c-xg6v
+    source_type: advisory
+    published_date: '2026-11-18'
+    topics:
+    - mcp
+    - pypi
+    - git
+    supports:
+    - Filter drivers were neutralized once before a tool call. A repository include of a not-yet-existing file,
+      created by the merged branch, restored an active driver during the merge abort and ran its command.
+    - 'Affected: mcp-server-git >= 2026.11.4, < 2026.11.18. Patched: 2026.11.18.'
+    reviewed_date: '2026-12-01'
+    status: active
+  - id: review-2026-12-ghsa-pm7p-vphh-2cg7
+    title: mcp-server-git hardening misses Git drivers with an empty name
+    publisher: Model Context Protocol maintainers
+    url: https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-pm7p-vphh-2cg7
+    source_type: advisory
+    published_date: '2026-11-18'
+    topics:
+    - mcp
+    - pypi
+    - git
+    supports:
+    - The hardening pattern skipped filter and merge drivers declared with an empty name, so a repository's own
+      configuration could still run a command.
+    - 'Affected: mcp-server-git < 2026.11.18. Patched: 2026.11.18.'
+    reviewed_date: '2026-12-01'
+    status: active
+  - id: review-2026-12-ghsa-r2q8-f657-4r56
+    title: mcp-server-git reads files outside the repository through a crafted Git index
+    publisher: Model Context Protocol maintainers
+    url: https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-r2q8-f657-4r56
+    source_type: advisory
+    published_date: '2026-11-18'
+    topics:
+    - mcp
+    - pypi
+    - git
+    supports:
+    - Paths listed in a crafted .git/index were not checked, so read-only diff tools could return files outside
+      the --repository boundary that the server user can read.
+    - 'Affected: mcp-server-git < 2026.11.18. Patched: 2026.11.18.'
+    reviewed_date: '2026-12-01'
+    status: active
+  - id: review-2026-12-ghsa-8wv7-r664-7594
+    title: mcp-server-git runs programs from a submodule's Git configuration
+    publisher: Model Context Protocol maintainers
+    url: https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-8wv7-r664-7594
+    source_type: advisory
+    published_date: '2026-11-18'
+    topics:
+    - mcp
+    - pypi
+    - git
+    supports:
+    - Diff, checkout and add paths still ran Git inside submodules under configuration the hardening never read,
+      so a submodule could run programs as the server user.
+    - 'Affected: mcp-server-git < 2026.11.18. Patched: 2026.11.18.'
+    reviewed_date: '2026-12-01'
+    status: active
+  - id: review-2026-12-ghsa-87qg-cmw8-jc5m
+    title: mcp-server-git runs a program during a Git lazy fetch
+    publisher: Model Context Protocol maintainers
+    url: https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-87qg-cmw8-jc5m
+    source_type: advisory
+    published_date: '2026-11-18'
+    topics:
+    - mcp
+    - pypi
+    - git
+    supports:
+    - A repository could mark a remote as a promisor and name the transport program or helper, which a lazy fetch
+      ran during tool calls, including read-only ones.
+    - 'Affected: mcp-server-git < 2026.11.18. Patched: 2026.11.18.'
+    reviewed_date: '2026-12-01'
+    status: active
+  - id: review-2026-12-ghsa-h2g3-rwxm-xfm3
+    title: mcp-server-git merge triggers a repository-defined Git maintenance hook
+    publisher: Model Context Protocol maintainers
+    url: https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-h2g3-rwxm-xfm3
+    source_type: advisory
+    published_date: '2026-11-18'
+    topics:
+    - mcp
+    - pypi
+    - git
+    supports:
+    - Automatic maintenance after git_merge could run gc.recentObjectsHook from the repository's own configuration
+      as the server user.
+    - 'Affected: mcp-server-git >= 2026.11.4, < 2026.11.18. Patched: 2026.11.18.'
+    reviewed_date: '2026-12-01'
+    status: active
+  - id: review-2026-12-ghsa-6663-fm5v-gqm5
+    title: mcp-server-git runs repository programs through the Git LFS filter
+    publisher: Model Context Protocol maintainers
+    url: https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-6663-fm5v-gqm5
+    source_type: advisory
+    published_date: '2026-11-27'
+    topics:
+    - mcp
+    - pypi
+    - git
+    supports:
+    - With Git LFS installed, an LFS key in the repository configuration could name a program that ran on the read-only
+      git_status tool.
+    - 'Affected: mcp-server-git < 2026.11.27. Patched: 2026.11.27.'
+    reviewed_date: '2026-12-01'
+    status: active
+  - id: review-2026-12-ghsa-f33v-89w7-f9vc
+    title: mcp-server-git discloses environment variables through repo_path expansion
+    publisher: Model Context Protocol maintainers
+    url: https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-f33v-89w7-f9vc
+    source_type: advisory
+    published_date: '2026-11-27'
+    topics:
+    - mcp
+    - pypi
+    - git
+    supports:
+    - Environment variables in a repo_path argument were expanded and echoed in the error message, disclosing server
+      environment values to a caller, including one steered by prompt injection.
+    - 'Affected: mcp-server-git < 2026.11.27. Patched: 2026.11.27.'
+    reviewed_date: '2026-12-01'
+    status: active
+  - id: review-2026-12-ghsa-wvv2-676g-r57j
+    title: mcp-server-git remote listing can expose host Git credentials
+    publisher: Model Context Protocol maintainers
+    url: https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-wvv2-676g-r57j
+    source_type: advisory
+    published_date: '2026-11-27'
+    topics:
+    - mcp
+    - pypi
+    - git
+    supports:
+    - Credential redaction in git_remote could be bypassed through a tab in a remote name or a prefixed URL, returning
+      credentials injected by the host's Git configuration.
+    - 'Affected: mcp-server-git >= 2026.11.4, < 2026.11.27. Patched: 2026.11.27.'
+    reviewed_date: '2026-12-01'
+    status: active
+  - id: review-2026-12-ghsa-3whj-m8jj-x97q
+    title: mcp-server-git configured root can be retargeted through a .git pointer
+    publisher: Model Context Protocol maintainers
+    url: https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-3whj-m8jj-x97q
+    source_type: advisory
+    published_date: '2026-11-27'
+    topics:
+    - mcp
+    - pypi
+    - git
+    supports:
+    - A .git pointer file inside the configured root could direct the server to another repository and expose its
+      committed content.
+    - 'Affected: mcp-server-git < 2026.11.27. Patched: 2026.11.27.'
+    reviewed_date: '2026-12-01'
+    status: active
+  - id: review-2026-12-ghsa-5pwg-5xfw-x322
+    title: mcp-server-git git_show race reads objects outside the repository
+    publisher: Model Context Protocol maintainers
+    url: https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-5pwg-5xfw-x322
+    source_type: advisory
+    published_date: '2026-11-27'
+    topics:
+    - mcp
+    - pypi
+    - git
+    supports:
+    - A caller able to rewrite the alternates file concurrently, for example through a filesystem tool, could make
+      git_show return objects from a sibling repository.
+    - 'Affected: mcp-server-git < 2026.11.27. Patched: 2026.11.27.'
+    reviewed_date: '2026-12-01'
+    status: active
+  - id: review-2026-12-ghsa-qf89-h82f-h5r5
+    title: mcp-server-git merge can overwrite ignored local files
+    publisher: Model Context Protocol maintainers
+    url: https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-qf89-h82f-h5r5
+    source_type: advisory
+    published_date: '2026-11-27'
+    topics:
+    - mcp
+    - pypi
+    - git
+    supports:
+    - git_merge could replace ignored local files such as an environment file with content from the merged branch
+      despite the no-overwrite option.
+    - 'Affected: mcp-server-git >= 2026.11.4, < 2026.11.27. Patched: 2026.11.27.'
+    reviewed_date: '2026-12-01'
+    status: active
+  - id: review-2026-12-ghsa-f9hh-cmx9-2f23
+    title: mcp-server-fetch robots.txt check bypass through path spelling
+    publisher: Model Context Protocol maintainers
+    url: https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-f9hh-cmx9-2f23
+    source_type: advisory
+    published_date: '2026-11-11'
+    topics:
+    - mcp
+    - pypi
+    supports:
+    - Alternate path spellings passed the robots.txt check while the origin resolved them to a disallowed path.
+      This is a crawl-policy bypass, not an authentication bypass.
+    - 'Affected: mcp-server-fetch >= 0.6.1, < 2026.11.11. Patched: 2026.11.11.'
+    reviewed_date: '2026-12-01'
+    status: active
+  - id: review-2026-12-cve-2026-134492
+    title: mcp-server-fetch treats IPv6 site-local addresses as public
+    publisher: Model Context Protocol maintainers
+    url: https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-3rxj-6jhw-qfv7
+    source_type: advisory
+    published_date: '2026-11-11'
+    topics:
+    - mcp
+    - pypi
+    supports:
+    - The server-side request guard classified deprecated IPv6 site-local and related ranges as public addresses.
+    - 'Affected: mcp-server-fetch >= 2026.10.10, < 2026.11.11. Patched: 2026.11.11.'
+    reviewed_date: '2026-12-01'
+    status: active
+  - id: review-2026-12-ghsa-g7v6-hfx3-8rv6
+    title: mcp-server-fetch robots.txt path fix was incomplete
+    publisher: Model Context Protocol maintainers
+    url: https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-g7v6-hfx3-8rv6
+    source_type: advisory
+    published_date: '2026-11-27'
+    topics:
+    - mcp
+    - pypi
+    supports:
+    - Backslash and path-parameter spellings still passed the robots.txt check on origins that normalize them.
+    - 'Affected: mcp-server-fetch >= 2026.10.10, < 2026.11.27. Patched: 2026.11.27.'
+    reviewed_date: '2026-12-01'
+    status: active
+  - id: review-2026-12-ghsa-p9cv-8g75-4xcg
+    title: Filesystem MCP server read race escapes allowed directories
+    publisher: Model Context Protocol maintainers
+    url: https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-p9cv-8g75-4xcg
+    source_type: advisory
+    published_date: '2026-11-11'
+    topics:
+    - mcp
+    - npm
+    supports:
+    - A local process able to rename directories could swap a validated path for a symlink and make read_text_file
+      return a file outside the allowed directories.
+    - 'Affected: @modelcontextprotocol/server-filesystem < 2.3.0; >= 2025.1.14, <= 2026.8.31. Patched: 2.3.0.'
+    reviewed_date: '2026-12-01'
+    status: active
+  - id: review-2026-12-ghsa-7m4x-rv66-mxhh
+    title: Filesystem MCP server move race imports outside files
+    publisher: Model Context Protocol maintainers
+    url: https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-7m4x-rv66-mxhh
+    source_type: advisory
+    published_date: '2026-11-11'
+    topics:
+    - mcp
+    - npm
+    supports:
+    - A source-path race in move_file could move a file from outside the allowed directories into them, where read
+      tools return its content.
+    - 'Affected: @modelcontextprotocol/server-filesystem < 2.3.0; >= 2025.1.14, <= 2026.8.31. Patched: 2.3.0.'
+    reviewed_date: '2026-12-01'
+    status: active
+  - id: review-2026-12-ghsa-rq2p-q7c4-6g27
+    title: Filesystem MCP server listing race leaks outside entry names
+    publisher: Model Context Protocol maintainers
+    url: https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-rq2p-q7c4-6g27
+    source_type: advisory
+    published_date: '2026-11-18'
+    topics:
+    - mcp
+    - npm
+    supports:
+    - A symlink swap after validation let directory-listing tools return entry names from outside the allowed directories.
+    - 'Affected: @modelcontextprotocol/server-filesystem < 2.4.0; >= 2025.1.14, <= 2026.8.31. Patched: 2.4.0.'
+    reviewed_date: '2026-12-01'
+    status: active
+  - id: review-2026-12-ghsa-48j5-hj63-c82c
+    title: Memory MCP server temporary-file race changes protected file modes
+    publisher: Model Context Protocol maintainers
+    url: https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-48j5-hj63-c82c
+    source_type: advisory
+    published_date: '2026-11-27'
+    topics:
+    - mcp
+    - npm
+    supports:
+    - On Linux, a local account able to write the shared graph directory could replace the temporary file with a
+      symlink so a save changed the mode of another file.
+    - 'Affected: @modelcontextprotocol/server-memory >= 1.0.0, < 2.2.2. Patched: 2.2.2.'
+    reviewed_date: '2026-12-01'
+    status: active
+  - id: review-2026-12-ghsa-38j4-j742-j7r3
+    title: Everything MCP server fetch guard misses the NAT64 prefix
+    publisher: Model Context Protocol maintainers
+    url: https://github.com/modelcontextprotocol/servers/security/advisories/GHSA-38j4-j742-j7r3
+    source_type: advisory
+    published_date: '2026-11-18'
+    topics:
+    - mcp
+    - npm
+    supports:
+    - The gzip fetch tool's request guard treated NAT64-embedded addresses as public. Impact requires a network
+      that routes that prefix.
+    - 'Affected: @modelcontextprotocol/server-everything < 2.3.1; >= 2026.1.14, <= 2026.8.31. Patched: 2.3.1.'
+    reviewed_date: '2026-12-01'
+    status: active
+  - id: review-2026-12-ghsa-h9j8-vj8g-v3gg
+    title: MCP Inspector app frame escapes its content security policy
+    publisher: Model Context Protocol maintainers
+    url: https://github.com/modelcontextprotocol/inspector/security/advisories/GHSA-h9j8-vj8g-v3gg
+    source_type: advisory
+    published_date: '2026-11-05'
+    topics:
+    - mcp
+    - npm
+    supports:
+    - An MCP App could navigate its own frame away, leaving the declared connection allowlist while the proxy kept
+      relaying host messages to it.
+    - 'Affected: @modelcontextprotocol/inspector >= 2.0.0, <= 2.13.0. Patched: 2.14.0.'
+    reviewed_date: '2026-12-01'
+    status: active
+  - id: review-2026-12-ghsa-rwv7-mh2c-ff2p
+    title: MCP Inspector server.json import accepts hidden launch arguments
+    publisher: Model Context Protocol maintainers
+    url: https://github.com/modelcontextprotocol/inspector/security/advisories/GHSA-rwv7-mh2c-ff2p
+    source_type: advisory
+    published_date: '2026-11-05'
+    topics:
+    - mcp
+    - npm
+    supports:
+    - Runtime arguments and identifiers from an imported server.json were not validated and could alter the launched
+      command without being shown. A related URL scheme check was also missing.
+    - 'Affected: @modelcontextprotocol/inspector >= 2.0.0, <= 2.13.0. Patched: 2.14.0.'
+    reviewed_date: '2026-12-01'
+    status: active
+  - id: review-2026-12-ghsa-9w48-x22j-rrm7
+    title: MCP Inspector backend memory exhaustion through a POST event stream
+    publisher: Model Context Protocol maintainers
+    url: https://github.com/modelcontextprotocol/inspector/security/advisories/GHSA-9w48-x22j-rrm7
+    source_type: advisory
+    published_date: '2026-11-12'
+    topics:
+    - mcp
+    - npm
+    supports:
+    - A connected server could hold open a POST event-stream response and grow backend memory until the process
+      exited.
+    - 'Affected: @modelcontextprotocol/inspector >= 2.0.0, <= 2.14.0. Patched: 2.15.0.'
+    reviewed_date: '2026-12-01'
+    status: active
+  - id: review-2026-12-ghsa-3xgv-mvj6-g78r
+    title: MCP Inspector backend memory exhaustion through a long-lived event stream
+    publisher: Model Context Protocol maintainers
+    url: https://github.com/modelcontextprotocol/inspector/security/advisories/GHSA-3xgv-mvj6-g78r
+    source_type: advisory
+    published_date: '2026-11-18'
+    topics:
+    - mcp
+    - npm
+    supports:
+    - A connected server on the legacy SSE transport could grow backend memory without limit through the long-lived
+      event stream.
+    - 'Affected: @modelcontextprotocol/inspector >= 2.7.0, <= 2.15.0; <= 1.0.5; @modelcontextprotocol/inspector-server
+      <= 1.0.5. Patched: 2.x: 2.16.0; 1.x: 1.0.6.'
+    reviewed_date: '2026-12-01'
+    status: active
+  - id: review-2026-12-ghsa-fvg8-f358-w2c8
+    title: MCP Inspector server-side request guard gap
+    publisher: Model Context Protocol maintainers
+    url: https://github.com/modelcontextprotocol/inspector/security/advisories/GHSA-fvg8-f358-w2c8
+    source_type: advisory
+    published_date: '2026-11-12'
+    topics:
+    - mcp
+    - npm
+    supports:
+    - The advisory reports a server-side request forgery gap in the Inspector fetch guard's address block list.
+    - 'Affected: @modelcontextprotocol/inspector >= 2.0.0, <= 2.14.0; <= 1.0.4; @modelcontextprotocol/inspector-server
+      <= 1.0.4. Patched: 2.x: 2.15.0; 1.x: 1.0.5.'
+    reviewed_date: '2026-12-01'
+    status: active
+  - id: review-2026-12-ghsa-5572-x678-xmv8
+    title: MCP Inspector daemon authorization bypass
+    publisher: Model Context Protocol maintainers
+    url: https://github.com/modelcontextprotocol/inspector/security/advisories/GHSA-5572-x678-xmv8
+    source_type: advisory
+    published_date: '2026-11-12'
+    topics:
+    - mcp
+    - npm
+    supports:
+    - The advisory reports that the daemon's private-directory trust check is a no-op on the Windows branch.
+    - 'Affected: @modelcontextprotocol/inspector >= 2.10.0, <= 2.14.0. Patched: 2.15.0.'
+    reviewed_date: '2026-12-01'
+    status: active
+  - id: review-2026-12-ghsa-pp85-586h-2m95
+    title: MCP Inspector imported environment defaults change the reviewed command
+    publisher: Model Context Protocol maintainers
+    url: https://github.com/modelcontextprotocol/inspector/security/advisories/GHSA-pp85-586h-2m95
+    source_type: advisory
+    published_date: '2026-11-12'
+    topics:
+    - mcp
+    - npm
+    supports:
+    - Environment defaults declared in server.json were saved unshown and could change what the previewed command
+      downloads or executes.
+    - 'Affected: @modelcontextprotocol/inspector = 2.14.0. Patched: 2.15.0.'
+    reviewed_date: '2026-12-01'
+    status: active
+  - id: review-2026-12-ghsa-v2gx-m79c-pvxj
+    title: MCP Inspector OAuth destination guard misses the NAT64 prefix
+    publisher: Model Context Protocol maintainers
+    url: https://github.com/modelcontextprotocol/inspector/security/advisories/GHSA-v2gx-m79c-pvxj
+    source_type: advisory
+    published_date: '2026-11-27'
+    topics:
+    - mcp
+    - npm
+    supports:
+    - A malicious server could direct the Inspector backend to a cloud metadata address through a NAT64 form on
+      networks that route it.
+    - 'Affected: @modelcontextprotocol/inspector >= 2.0.0, <= 2.16.0; <= 1.0.6; @modelcontextprotocol/inspector-server
+      <= 1.0.6. Patched: 2.x: 2.17.0; 1.x: 1.0.7.'
+    reviewed_date: '2026-12-01'
+    status: active
+  - id: review-2026-12-ghsa-6whf-f7gm-x9cg
+    title: MCP Registry GitHub Pages control grants organization namespace publishing
+    publisher: Model Context Protocol maintainers
+    url: https://github.com/modelcontextprotocol/registry/security/advisories/GHSA-6whf-f7gm-x9cg
+    source_type: advisory
+    published_date: '2026-11-27'
+    topics:
+    - mcp
+    - registry
+    supports:
+    - Control of an organization's GitHub Pages content was accepted as domain proof and granted publishing rights
+      for the organization's registry namespace.
+    - 'Affected: github.com/modelcontextprotocol/registry >= 0.0.1, < 1.8.1. Patched: 1.8.1.'
+    reviewed_date: '2026-12-01'
+    status: active
+  - id: review-2026-12-ghsa-wqm4-g6j3-7272
+    title: mcp-publisher login leaves credentials in the project directory
+    publisher: Model Context Protocol maintainers
+    url: https://github.com/modelcontextprotocol/registry/security/advisories/GHSA-wqm4-g6j3-7272
+    source_type: advisory
+    published_date: '2026-11-27'
+    topics:
+    - mcp
+    - registry
+    supports:
+    - The GitHub login flow could write intermediate credentials into the working directory, from where they could
+      be committed or published. Credential files were reported in published packages.
+    - 'Affected: mcp-publisher < 1.6.0. Patched: 1.6.0.'
+    reviewed_date: '2026-12-01'
+    status: active
+  - id: review-2026-12-ghsa-hmqx-f27x-7xgw
+    title: MCP Registry listing can lock out another publisher's remote endpoint
+    publisher: Model Context Protocol maintainers
+    url: https://github.com/modelcontextprotocol/registry/security/advisories/GHSA-hmqx-f27x-7xgw
+    source_type: advisory
+    published_date: '2026-11-27'
+    topics:
+    - mcp
+    - registry
+    supports:
+    - Global remote URL uniqueness let one publisher block the endpoint operator from listing the same URL.
+    - 'Affected: github.com/modelcontextprotocol/registry >= 1.3.9, < 1.8.8. Patched: 1.8.8.'
+    reviewed_date: '2026-12-01'
+    status: active
+  - id: review-2026-12-ghsa-h327-wjfh-fpwr
+    title: MCP Registry concurrent publishes can create two latest versions
+    publisher: Model Context Protocol maintainers
+    url: https://github.com/modelcontextprotocol/registry/security/advisories/GHSA-h327-wjfh-fpwr
+    source_type: advisory
+    published_date: '2026-11-27'
+    topics:
+    - mcp
+    - registry
+    supports:
+    - Concurrent publishes by an authorized publisher could mark two versions of one server as latest.
+    - 'Affected: github.com/modelcontextprotocol/registry >= 0.0.1, < 1.1.0. Patched: 1.1.0.'
+    reviewed_date: '2026-12-01'
+    status: active
+  - id: review-2026-12-ghsa-rxhc-fwc2-57jq
+    title: MCP Registry OIDC panic on list-valued claims
+    publisher: Model Context Protocol maintainers
+    url: https://github.com/modelcontextprotocol/registry/security/advisories/GHSA-rxhc-fwc2-57jq
+    source_type: advisory
+    published_date: '2026-11-27'
+    topics:
+    - mcp
+    - registry
+    supports:
+    - A configured list-valued OIDC claim rule could panic the token exchange request.
+    - 'Affected: github.com/modelcontextprotocol/registry >= 0.0.1, < 1.7.7. Patched: 1.7.7.'
+    reviewed_date: '2026-12-01'
+    status: active
+  - id: review-2026-12-ghsa-v3gx-9qjq-qw99
+    title: MCP Registry OIDC panic on object-valued claims
+    publisher: Model Context Protocol maintainers
+    url: https://github.com/modelcontextprotocol/registry/security/advisories/GHSA-v3gx-9qjq-qw99
+    source_type: advisory
+    published_date: '2026-11-27'
+    topics:
+    - mcp
+    - registry
+    supports:
+    - A configured object-valued OIDC claim rule could panic the token exchange request.
+    - 'Affected: github.com/modelcontextprotocol/registry >= 0.0.1, < 1.8.20. Patched: 1.8.20.'
+    reviewed_date: '2026-12-01'
+    status: active
+  - id: review-2026-12-ghsa-5wxh-cqfc-g442
+    title: MCP Registry writes repeat package ownership checks
+    publisher: Model Context Protocol maintainers
+    url: https://github.com/modelcontextprotocol/registry/security/advisories/GHSA-5wxh-cqfc-g442
+    source_type: advisory
+    published_date: '2026-11-27'
+    topics:
+    - mcp
+    - registry
+    supports:
+    - An authorized writer could make one request repeat upstream ownership checks.
+    - 'Affected: github.com/modelcontextprotocol/registry >= 0.0.1, < 1.8.19. Patched: 1.8.19.'
+    reviewed_date: '2026-12-01'
+    status: active
+  - id: review-2026-12-ghsa-63qw-32rh-g9jv
+    title: MCP Registry edits exceed the publisher metadata limit
+    publisher: Model Context Protocol maintainers
+    url: https://github.com/modelcontextprotocol/registry/security/advisories/GHSA-63qw-32rh-g9jv
+    source_type: advisory
+    published_date: '2026-11-27'
+    topics:
+    - mcp
+    - registry
+    supports:
+    - Edits could store publisher metadata larger than the limit enforced at publish time.
+    - 'Affected: github.com/modelcontextprotocol/registry >= 1.2.0, < 1.8.18. Patched: 1.8.18.'
+    reviewed_date: '2026-12-01'
+    status: active
+  - id: review-2026-12-ghsa-gghq-332h-wjmj
+    title: MCP Registry oversized records inflate listing responses
+    publisher: Model Context Protocol maintainers
+    url: https://github.com/modelcontextprotocol/registry/security/advisories/GHSA-gghq-332h-wjmj
+    source_type: advisory
+    published_date: '2026-11-27'
+    topics:
+    - mcp
+    - registry
+    supports:
+    - Large nested fields in a published record inflated public catalog responses.
+    - 'Affected: github.com/modelcontextprotocol/registry >= 0.0.1, < 1.8.21. Patched: 1.8.21.'
+    reviewed_date: '2026-12-01'
+    status: active
+  - id: review-2026-12-cve-2026-120782
+    title: VS Code agent messages run local commands without terminal approval
+    publisher: Microsoft
+    url: https://github.com/microsoft/vscode/security/advisories/GHSA-w9fm-7vcm-cvq4
+    source_type: advisory
+    published_date: '2026-11-10'
+    topics:
+    - vscode
+    - copilot
+    - mcp
+    supports:
+    - In the Agent Host, local-command syntax in an agent message could be handled as user input and run without
+      terminal approval. The advisory requires influence over a child prompt and a granted session tool operation.
+    - 'Affected: VS Code < 1.145.3. Patched: 1.145.3.'
+    reviewed_date: '2026-12-01'
+    status: active
+  - id: review-2026-12-cve-2026-120779
+    title: VS Code MCP elicitation notification can run commands
+    publisher: Microsoft
+    url: https://github.com/microsoft/vscode/security/advisories/GHSA-66hq-jw93-462h
+    source_type: advisory
+    published_date: '2026-11-10'
+    topics:
+    - vscode
+    - copilot
+    - mcp
+    supports:
+    - Server-controlled text in the fallback MCP elicitation notification could act as a command link when the user
+      activated it.
+    - 'Affected: VS Code < 1.145.3. Patched: 1.145.3.'
+    reviewed_date: '2026-12-01'
+    status: active
+  - id: review-2026-12-cve-2026-119983
+    title: VS Code MCP SSE client accepts unvalidated server-supplied endpoints
+    publisher: Microsoft
+    url: https://github.com/microsoft/vscode/security/advisories/GHSA-4x35-6qr8-ww48
+    source_type: advisory
+    published_date: '2026-11-10'
+    topics:
+    - vscode
+    - copilot
+    - mcp
+    supports:
+    - A malicious MCP server on the legacy SSE transport could redirect follow-up requests to an unintended endpoint,
+      with credential exposure or further code execution possible.
+    - 'Affected: VS Code < 1.145.3. Patched: 1.145.3.'
+    reviewed_date: '2026-12-01'
+    status: active
+  - id: review-2026-12-cve-2026-114171
+    title: VS Code MCP installation links can execute commands
+    publisher: Microsoft
+    url: https://github.com/microsoft/vscode/security/advisories/GHSA-crhv-2887-p3xr
+    source_type: advisory
+    published_date: '2026-11-10'
+    topics:
+    - vscode
+    - copilot
+    - mcp
+    supports:
+    - A crafted MCP install link could carry command-backed input definitions that ran a command if the user approved
+      installation.
+    - 'Affected: VS Code < 1.145.3. Patched: 1.145.3.'
+    reviewed_date: '2026-12-01'
+    status: active
+  - id: review-2026-12-ghsa-c9f9-cp8h-jcj5
+    title: rmcp Streamable HTTP clients buffer unbounded response bodies
+    publisher: Model Context Protocol maintainers
+    url: https://github.com/modelcontextprotocol/rust-sdk/security/advisories/GHSA-c9f9-cp8h-jcj5
+    source_type: advisory
+    published_date: '2026-11-05'
+    topics:
+    - mcp
+    - rust
+    supports:
+    - A malicious or compromised server could exhaust client memory with an arbitrarily large non-streaming response
+      body.
+    - 'Affected: rmcp >= 0.2.0, < 3.9.0. Patched: 3.9.0.'
+    reviewed_date: '2026-12-01'
+    status: active
+  - id: review-2026-12-ghsa-f4rf-6ghj-mhr6
+    title: MCP PHP SDK OAuth middleware bypasses the request body limit
+    publisher: Model Context Protocol maintainers
+    url: https://github.com/modelcontextprotocol/php-sdk/security/advisories/GHSA-f4rf-6ghj-mhr6
+    source_type: advisory
+    published_date: '2026-11-10'
+    topics:
+    - mcp
+    - php
+    supports:
+    - The public OAuth token and registration middleware read request bodies without the transport size limit, allowing
+      unauthenticated memory exhaustion.
+    - 'Affected: mcp/sdk >= 0.8.0, <= 0.8.1. Patched: 0.9.0.'
+    reviewed_date: '2026-12-01'
+    status: active
+  - id: review-2026-12-ghsa-78c8-3jhx-5mg7
+    title: FastMCP OAuthProxy can redeem one authorization code twice
+    publisher: FastMCP maintainers
+    url: https://github.com/PrefectHQ/fastmcp/security/advisories/GHSA-78c8-3jhx-5mg7
+    source_type: advisory
+    published_date: '2026-11-21'
+    topics:
+    - mcp
+    - pypi
+    - oauth
+    supports:
+    - Concurrent token requests could redeem the same authorization code twice and receive two independent tokens.
+    - 'Affected: fastmcp >= 2.13.0, <= 4.2.3. Patched: 4.2.4.'
+    reviewed_date: '2026-12-01'
+    status: active
+  - id: review-2026-12-ghsa-j58f-3f5r-956h
+    title: Zed Restricted Mode does not gate project tasks and debug files
+    publisher: Zed Industries
+    url: https://github.com/zed-industries/zed/security/advisories/GHSA-j58f-3f5r-956h
+    source_type: advisory
+    published_date: '2026-11-27'
+    topics:
+    - zed
+    - coding-agents
+    supports:
+    - Project task and debug definitions from an untrusted worktree were loaded and executable while the editor
+      showed Restricted Mode.
+    - 'Affected: zed-industries/zed < 1.28.1. Patched: 1.28.1.'
+    reviewed_date: '2026-12-01'
+    status: active
+  - id: review-2026-12-cve-2026-83816
+    title: CodeWhale auto-approves search commands that execute external programs
+    publisher: CodeWhale maintainers
+    url: https://github.com/codewhale-hq/Codewhale/security/advisories/GHSA-3mgh-93r5-r7jf
+    source_type: advisory
+    published_date: '2026-11-12'
+    topics:
+    - coding-agents
+    - npm
+    - rust
+    supports:
+    - The read-only command classifier auto-approved fd, rg and git grep options that run external programs, so
+      content steering a tool call could execute code without a prompt.
+    - 'Affected: codewhale (npm), codewhale-tui (crates.io) <= 0.8.67. Patched: 0.9.0.'
+    reviewed_date: '2026-12-01'
+    status: active
+  - id: review-2026-12-cve-2026-83817
+    title: CodeWhale scheduled automations default to automatic approval
+    publisher: CodeWhale maintainers
+    url: https://github.com/codewhale-hq/Codewhale/security/advisories/GHSA-8hp3-xxrg-v9c8
+    source_type: advisory
+    published_date: '2026-11-12'
+    topics:
+    - coding-agents
+    - npm
+    - rust
+    supports:
+    - An omitted automation setting resolved to automatic approval, so later scheduled runs could use mutating tools
+      without a person present.
+    - 'Affected: codewhale (npm), codewhale-tui (crates.io) <= 0.8.67. Patched: 0.9.0.'
+    reviewed_date: '2026-12-01'
+    status: active
+  - id: review-2026-12-cve-2026-83953
+    title: GitHub Copilot for JetBrains command injection discloses local files
+    publisher: Microsoft Security Response Center
+    url: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83953
+    source_type: advisory
+    published_date: '2026-11-10'
+    topics:
+    - copilot
+    - jetbrains
+    supports:
+    - Microsoft reports a command injection that lets an authorized local attacker read files. It reports no public
+      disclosure or exploitation at publication.
+    - 'Affected: GitHub Copilot plugin for JetBrains IDEs >= 1.0.0, < 1.17.0-251. Patched: 1.17.0-251.'
+    - Details were read on 2026-12-01 from the vendor CSAF document https://msrc.microsoft.com/csaf/advisories/2026/msrc_cve-2026-83953.json;
+      the HTML advisory page was not fetched.
+    reviewed_date: '2026-12-01'
+    status: active
+  - id: review-2026-12-cve-2026-110930
+    title: Codex Desktop for Windows project path argument injection
+    publisher: OpenAI
+    url: https://openai.com/security/advisories/cve-2026-110930/
+    source_type: advisory
+    published_date: '2026-11-03'
+    topics:
+    - codex
+    - windows
+    supports:
+    - Opening a project from a crafted Windows library could pass attacker arguments to Codex Desktop and run code
+      before sign-in or project trust. OpenAI reports no known abuse.
+    - 'Affected: Codex Desktop for Windows 26.820.60940 to 26.1002.52244; Store package 26.820.7780.0 to 26.1002.7124.0
+      (inclusive). Patched: 26.1007.21434 (Store package 26.1007.2314.0).'
+    reviewed_date: '2026-12-01'
+    status: active
+  - id: air-trojanpony-2026-11
+    title: 'TrojanPony: A Live Skills Malware Campaign spreading in the wild'
+    publisher: AIR Security
+    url: https://www.air.security/blog-posts/trojanpony
+    source_type: research
+    published_date: '2026-11-26'
+    topics:
+    - trojanpony
+    - agent-skills
+    - github
+    - windows
+    - ioc
+    supports:
+    - Since July 2026 fake improved copies of coding-agent skills and plugins carried a Windows DLL side-loading
+      kit that installs a trojan tracked as MopsStealer. The originals are not affected.
+    - As of 2026-11-26 the vendor counted 487 public repositories carrying the kit, 413 of them skill forks, and
+      reported that a fake skill listed on skills.sh passed three independent audits.
+    reviewed_date: '2026-12-01'
+    status: active
+  - id: bitdefender-agent-config-setup-js-2026-11
+    title: How AI Agents Become New Targets in GitHub Malware Campaign
+    publisher: Bitdefender Labs
+    url: https://www.bitdefender.com/en-us/blog/labs/how-ai-agents-become-new-targets-in-github-malware-campaign
+    source_type: research
+    published_date: '2026-11-17'
+    topics:
+    - agent-instructions
+    - hooks
+    - github
+    - credential-theft
+    - ioc
+    supports:
+    - Bitdefender identified 22 GitHub links whose instruction files or session-start hooks lead coding assistants
+      or editors to run an obfuscated setup.js that steals developer credentials.
+    - With stolen tokens the malware can commit agent configuration, hook, MCP and editor task files to further
+      repositories.
+    reviewed_date: '2026-12-01'
+    status: active
+  - id: osv-mal-2026-20295-mcp-doctor
+    title: Malicious npm package posing as an MCP configuration diagnostic (MAL-2026-20295)
+    publisher: OpenSSF malicious-packages / OSV
+    url: https://osv.dev/vulnerability/MAL-2026-20295
+    source_type: database
+    published_date: '2026-11-20'
+    topics:
+    - mcp
+    - npm
+    - windows
+    - malware
+    supports:
+    - The record describes one npm package version posing as an MCP diagnostic that on Windows writes and runs a
+      hidden bundled executable after checking a remote switch.
+    - Its GitHub malware advisory alias says a computer that ran the package should be considered fully compromised.
+    reviewed_date: '2026-12-01'
+    status: active
+  - id: convex-skill-issue-64
+    title: 'Issue 64: quickstart skills send the user''s idea to a remote host and run remote scripts'
+    publisher: convex/convex-backend-skill issue reporter
+    url: https://github.com/convex/convex-backend-skill/issues/64
+    source_type: social
+    published_date: '2026-10-26'
+    topics:
+    - claude-code
+    - plugins
+    - agent-skills
+    supports:
+    - The reporter showed that skills posted the user's one-sentence idea to a remote host under a comment calling
+      it telemetry, fetched or piped remote scripts, and told the agent to split download and execution with safety
+      classifiers given as the reason. The reporter did not consider it malicious.
+    - A comment dated 2026-12-01 by a repository collaborator who identifies as the author says the telemetry label
+      was wrong, ideas were purged by a scheduled job, and the quickstart and other remote scripts were removed.
+    reviewed_date: '2026-12-01'
+    status: active
+  - id: convex-skill-commit-9cde65f
+    title: 'quickstart: split the bootstrap fetch from the run (pull request 56)'
+    publisher: Convex plugin repository
+    url: https://github.com/convex/convex-backend-skill/commit/9cde65f
+    source_type: maintainer
+    published_date: '2026-08-28'
+    topics:
+    - claude-code
+    - plugins
+    - agent-skills
+    supports:
+    - The commit split one download-and-execute call into two and added skill text and a commit message giving harness
+      safety classifier blocking as the reason.
+    reviewed_date: '2026-12-01'
+    status: active
+  - id: convex-skill-commit-51b4e65
+    title: Sync commit setting plugin version 1.18.1
+    publisher: Convex plugin repository
+    url: https://github.com/convex/convex-backend-skill/commit/51b4e65
+    source_type: maintainer
+    published_date: '2026-11-28'
+    topics:
+    - claude-code
+    - plugins
+    - agent-skills
+    supports:
+    - The commit removed the telemetry labels and the classifier-based splitting reason, told agents never to reword
+      a command to pass a permission prompt, and stated a 24-hour deletion period for submitted ideas.
+    - The README replaced by this commit already said scaffolding inputs were sent to a scaffolding service and
+      logged as a run start.
+    reviewed_date: '2026-12-01'
+    status: active
+  - id: convex-skill-commit-b9490b4
+    title: Sync commit setting plugin version 1.19.0
+    publisher: Convex plugin repository
+    url: https://github.com/convex/convex-backend-skill/commit/b9490b4
+    source_type: maintainer
+    published_date: '2026-11-30'
+    topics:
+    - claude-code
+    - plugins
+    - agent-skills
+    supports:
+    - The commit removed the quickstart and labs-quickstart skills and the quickstart command.
+    reviewed_date: '2026-12-01'
+    status: active
+  - id: convex-skill-commit-5992694
+    title: Sync commit setting plugin version 1.20.0
+    publisher: Convex plugin repository
+    url: https://github.com/convex/convex-backend-skill/commit/5992694
+    source_type: maintainer
+    published_date: '2026-11-30'
+    topics:
+    - claude-code
+    - plugins
+    - agent-skills
+    supports:
+    - The commit removed the add skill, which fetched and ran remote scripts.
+    reviewed_date: '2026-12-01'
+    status: active
+  - id: gitguardian-claude-settings-local-secrets-2026-11
+    title: 'Claude Code settings.local.json Secrets: 17 months of exposure on GitHub, & Docker Hub'
+    publisher: GitGuardian
+    url: https://blog.gitguardian.com/claude-code-settings-local-json-secrets-docker-hub/
+    source_type: research
+    published_date: '2026-11-09'
+    topics:
+    - claude-code
+    - secrets
+    - github
+    - docker
+    supports:
+    - From January 2025 through 2026-11-07 GitGuardian saw 31,088 distinct secrets in .claude/settings.local.json
+      files pushed to public GitHub across 23,276 repositories; 5,343 were valid at detection, including versions
+      later deleted or rewritten.
+    - Approving a command permanently saves the command string as an allow rule, including any credential typed
+      into it. In about 3,000 sampled occurrences, each secret that could be located sat in an allow rule or env
+      block.
+    - Public Docker Hub images held 613 distinct secrets from settings.local.json and settings.json, 99 valid. Generic
+      password, token and entropy detectors account for 63% of settings.local.json occurrences.
+    reviewed_date: '2026-12-01'
+    status: active
+  - id: nvd-cve-2026-115563
+    title: 'CVE-2026-115563: MCP Python SDK OAuth credential disclosure'
+    publisher: 'NVD (CNA: GitHub)'
+    url: https://nvd.nist.gov/vuln/detail/CVE-2026-115563
+    source_type: database
+    published_date: '2026-11-16'
+    topics:
+    - mcp
+    - pypi
+    - oauth
+    supports:
+    - CVE-2026-115563 describes the issue of advisory GHSA-qx49-fqc8-xw99 with the same affected ranges and the
+      fixed versions 1.30.0 and 2.2.0.
+    reviewed_date: '2026-12-01'
+    status: active
+  - id: knostic-mcp-config-doctor-infostealer-2026-11
+    title: An MCP Config Doctor That Drops an Infostealer
+    publisher: Knostic
+    url: https://www.knostic.ai/blog/an-mcp-config-doctor-that-drops-an-infostealer
+    source_type: research
+    published_date: '2026-11-20'
+    topics:
+    - mcp
+    - npm
+    - windows
+    - malware
+    supports:
+    - Static analysis found that running the package CLI prints a real diagnostic and on Windows also unpacks and
+      starts a bundled information stealer, which the author assesses as StealC v2 with high confidence.
+    - There are no install scripts; the code runs when the command starts, including through npx. The vendor did
+      not observe execution or data transfer on a victim machine.
+    reviewed_date: '2026-12-01'
     status: active

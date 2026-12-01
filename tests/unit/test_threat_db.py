@@ -15,19 +15,19 @@ PROJECT_ROOT = Path(__file__).parents[2]
 EXPECTED_AUTHORING_COVERAGE = {
     "attack_techniques_projected": 0,
     "attack_techniques_total": 40,
-    "campaigns_total": 18,
+    "campaigns_total": 20,
     "commit_indicators_projected": 1,
     "cves_projected": 0,
-    "cves_total": 243,
+    "cves_total": 294,
     "domains_projected": 7,
     "domains_total": 7,
     "ignored_missing_platform": 64,
-    "ignored_missing_version": 3,
+    "ignored_missing_version": 4,
     "ignored_unsupported_platform": 9,
     "malicious_skills_projected": 17,
-    "malicious_skills_total": 93,
+    "malicious_skills_total": 94,
     "malware_hashes_projected": 7,
-    "malware_hashes_total": 15,
+    "malware_hashes_total": 39,
 }
 
 
@@ -41,7 +41,7 @@ def test_bundled_database_contains_keyv_campaign_iocs():
     from agentsec.threat_db import load_bundled_database
 
     database = load_bundled_database()
-    assert database.version == "2.34.0"
+    assert database.version == "2.35.0"
     assert "6.0.0" in database.package_versions["keyv"]
     assert "@keyv/" not in database.wildcard_package_versions
     assert "6.0.0" in database.contested_wildcard_package_versions["@keyv/"]
@@ -106,11 +106,11 @@ def test_bundled_database_exposes_authoring_projection_coverage():
 
     coverage = load_bundled_database().authoring_coverage
 
-    assert coverage.malicious_skills_total == 93
+    assert coverage.malicious_skills_total == 94
     assert coverage.malicious_skills_projected == 17
     assert coverage.ignored_missing_platform == 64
     assert coverage.ignored_unsupported_platform == 9
-    assert coverage.ignored_missing_version == 3
+    assert coverage.ignored_missing_version == 4
 
 
 def test_authoring_schema_accepts_canonical_database():
@@ -312,7 +312,7 @@ def test_builder_normalizes_canonical_source_deterministically(tmp_path: Path):
     ]
 
     assert [result.returncode for result in results] == [0, 0]
-    assert all("version=2.34.0" in result.stdout for result in results)
+    assert all("version=2.35.0" in result.stdout for result in results)
     assert first_output.read_bytes() == second_output.read_bytes()
 
     payload = json.loads(first_output.read_text(encoding="utf-8"))
@@ -530,8 +530,8 @@ def test_runtime_loader_rejects_duplicate_commit_indicators(
     ("original", "replacement"),
     [
         (
-            '"version": "2.34.0"',
-            '"version": "2.34.0",\n  "version": "do-not-leak"',
+            '"version": "2.35.0"',
+            '"version": "2.35.0",\n  "version": "do-not-leak"',
         ),
         (
             '"author": "claude"',

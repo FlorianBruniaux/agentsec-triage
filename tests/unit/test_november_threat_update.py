@@ -450,7 +450,7 @@ def test_november_version_floors_add_branches_without_downgrades():
         "@modelcontextprotocol/server-legacy": "2.3.1",
         "claude-agent-sdk-python": "0.2.121",
         "fastmcp-3": "3.4.10",
-        "fastmcp-4": "4.1.2",
+        "fastmcp-4": "4.2.4",  # raised on December 1, 2026
         "@sylphx/pdf-reader-mcp": "3.0.1",
         "mcp-sanitizer": "1.4.0",
         "chrome-devtools-mcp": "1.5.0",

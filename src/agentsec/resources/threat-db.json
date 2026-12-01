@@ -2,19 +2,19 @@
   "authoring_coverage": {
     "attack_techniques_projected": 0,
     "attack_techniques_total": 40,
-    "campaigns_total": 18,
+    "campaigns_total": 20,
     "commit_indicators_projected": 1,
     "cves_projected": 0,
-    "cves_total": 243,
+    "cves_total": 294,
     "domains_projected": 7,
     "domains_total": 7,
     "ignored_missing_platform": 64,
-    "ignored_missing_version": 3,
+    "ignored_missing_version": 4,
     "ignored_unsupported_platform": 9,
     "malicious_skills_projected": 17,
-    "malicious_skills_total": 93,
+    "malicious_skills_total": 94,
     "malware_hashes_projected": 7,
-    "malware_hashes_total": 15
+    "malware_hashes_total": 39
   },
   "campaign_hashes": {
     "fakegit-smartloader-2025-03": {
@@ -204,7 +204,7 @@
       "2.11.6"
     ]
   },
-  "updated": "2026-11-05",
-  "version": "2.34.0",
+  "updated": "2026-12-01",
+  "version": "2.35.0",
   "wildcard_package_versions": {}
 }

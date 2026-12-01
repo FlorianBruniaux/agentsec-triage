@@ -265,7 +265,7 @@ def test_coverage_gap_floors_rise_without_lowering_or_inventing():
     assert floors["mcp-inspector"] == "0.16.6"
     assert floors["mcp-java-sdk"] == "1.1.1"
     assert floors["github-mcp-server"] == "1.1.0"
-    assert floors["mcp-registry"] == "1.7.5"
+    assert floors["mcp-registry"] == "1.8.21"  # raised on December 1, 2026
     assert floors["copilot-cli"] == "0.0.423"
     assert floors["claude-code-action"] == "1.0.94"
     assert floors["cursor"] == "3.0.0"
