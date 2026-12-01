@@ -1,0 +1,73 @@
+Create ONE polished technical DATA INFOGRAPHIC for the public Python project AgentSec Triage. Landscape 3:2 canvas, native resolution. This is an explanatory engineering poster, not a decorative illustration. All visible copy is ENGLISH, closed and specified verbatim below.
+
+EDITORIAL VISUAL STYLE
+Warm ivory paper #F3F0E9, warm white cards #FBF9F4, near-black graphite #191B1D, charcoal #292C30, vivid orange #F97316. Huge bold condensed headline resembling Barlow Condensed, clean IBM Plex Sans style body, IBM Plex Mono style technical labels. Dark text on paper and black text on orange. Fine graphite pencil drawings with crisp geometric cards, modest corner radii, thin charcoal outlines, occasional hard offset shadows, small orange industrial brick markers. Generous gutters, subtle paper grain, strong typographic hierarchy. Only the bounded-scan panel is a saturated orange card. Small purposeful pencil drawings: reviewed source pages by the intelligence card, a folder by the repository card, a magnifier by the scan, a report by the output, a human reviewing a checklist by the response guidance. No decorative robot or radar. No gradients, neon, blue, teal, purple, glossy 3D, stock imagery, logos, invented stamps or charts.
+
+CANVAS AND HIERARCHY
+A spacious header at the top. Under it, two equal preparation cards: reviewed intelligence on the left, operator-selected root on the right. The main middle row has a wide orange bounded-scan panel on the left, and a separate paper report panel on the right. In the scan panel place two small paper blocks in one horizontal sequence, with the three detector names below them. In the report panel put the output formats and contents first, then a clearly aligned three-row exit-code table with one row per code. The bottom row has three equal informational cards: an exact fixture example, manual response, coverage limits. A narrow source footer completes the poster. Keep all body text readable when the entire poster is displayed at 1000 pixels wide. Use short lines and generous breathing room. This is a finished publication: no layout annotations, measurement guides, coordinates, percentages or construction labels.
+
+CLOSED VISIBLE TEXT INVENTORY
+Header eyebrow, once: "AGENTSEC TRIAGE · ALPHA"
+Huge main headline, once: "Turn threat research into repository checks."
+Subtitle, once: "Read-only, offline scans of one explicit local root."
+
+Top-left card, each string once:
+"REVIEWED INTELLIGENCE"
+"Maintainers: sources + regression-tested rules"
+"Bundled database, loaded locally"
+"Catalogue size is not detector coverage"
+
+Top-right card, each string once:
+"OPERATOR-SELECTED ROOT"
+"One local repository + explicit scope"
+"Lockfiles · packages · hashes · agent config"
+
+Orange middle-left panel, each string once:
+"BOUNDED SCAN"
+"Discover supported inputs"
+"Run applicable detectors"
+"shai-hulud-keyv"
+"fakegit-archive-lure"
+"clawhavoc-skill"
+"Target content is never executed or modified"
+
+Paper middle-right report panel, each string once:
+"REPORT + EXIT STATUS"
+"Human · JSON v2 · SARIF 2.1.0"
+"Findings · diagnostics · exclusions · coverage"
+"Applicable selected checks only"
+Exit table row one, once: "0" followed by "Complete, no findings"
+Exit table row two, once: "1" followed by "Findings need action or review"
+Exit table row three, once: "2" followed by "Incomplete or error"
+Report-panel closing line, once: "Exit 2 takes precedence; findings are retained"
+
+Bottom-left example card, each string once:
+"FIXTURE EXAMPLE"
+"package-lock.json: keyv@6.0.0"
+"critical / confirmed"
+"Version match, not proof of execution"
+
+Bottom-middle response card, each string once:
+"HUMAN RESPONSE"
+"Collect evidence, contain, remediate, verify"
+"Versioned playbooks guide the operator"
+"No automatic remediation"
+
+Bottom-right limits card, each string once:
+"COVERAGE LIMITS"
+"No Git history, archive contents or host state"
+"Only implemented detectors and supported inputs"
+"No clean-system certificate"
+
+Footer, once: "Sources: README · docs/examples.md · src/agentsec"
+
+EXACT DIRECTED CONNECTOR INVENTORY
+The graph is acyclic. Draw exactly these four directed connectors, and no other arrows, even inside pencil drawings:
+1. One connector from the bottom edge of REVIEWED INTELLIGENCE to the top edge of BOUNDED SCAN. It represents the locally bundled rules and database entering the scanner.
+2. One connector from the bottom edge of OPERATOR-SELECTED ROOT to a separate entry on BOUNDED SCAN. Use a clean elbow routed through empty gutter space. It represents the selected repository inputs entering the scanner. Do not route it through the report panel or through any text.
+3. Inside BOUNDED SCAN, one rightward arrow from Discover supported inputs to Run applicable detectors. The detector names beneath are a list, never a sequence of stages.
+4. One horizontal arrow from the right edge of BOUNDED SCAN to the left edge of REPORT + EXIT STATUS. It represents the scan result being reported.
+The three exit-code rows are alternatives, never sequential steps. No connectors between them. The three bottom cards have no connectors. There is no return, replay or remediation loop. Never draw an arrow from response guidance back into the repository.
+
+FAITHFULNESS
+Print exactly the text inventory, each string once, with the exit codes in their table and nowhere else except the explicit closing line mentioning Exit 2. Do not print these instruction headings, connector numbers, colour codes or layout words. No extra visible caption, number, name, initials, slogan, logo, watermark, statistic, claim of total security, future capability or performance claim. The only orange panel is BOUNDED SCAN. Confidence and severity are separate fields in the fixture example. The scanner reads local repository files and does not execute target content or perform automatic remediation. The report retains findings when the scan is incomplete. Source facts are public project documentation, code and inert regression fixtures. Everything needed is in this brief; do not browse or invent.
